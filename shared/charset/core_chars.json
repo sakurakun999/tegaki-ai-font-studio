@@ -1,0 +1,3422 @@
+{
+  "version": "1.0",
+  "count": 281,
+  "groups": [
+    {
+      "id": "hiragana",
+      "label": "ひらがな",
+      "count": 82,
+      "chars": [
+        {
+          "char": "あ",
+          "codepoint": "U+3042",
+          "category": "hiragana",
+          "guide": "cjk"
+        },
+        {
+          "char": "い",
+          "codepoint": "U+3044",
+          "category": "hiragana",
+          "guide": "cjk"
+        },
+        {
+          "char": "う",
+          "codepoint": "U+3046",
+          "category": "hiragana",
+          "guide": "cjk"
+        },
+        {
+          "char": "え",
+          "codepoint": "U+3048",
+          "category": "hiragana",
+          "guide": "cjk"
+        },
+        {
+          "char": "お",
+          "codepoint": "U+304A",
+          "category": "hiragana",
+          "guide": "cjk"
+        },
+        {
+          "char": "か",
+          "codepoint": "U+304B",
+          "category": "hiragana",
+          "guide": "cjk"
+        },
+        {
+          "char": "き",
+          "codepoint": "U+304D",
+          "category": "hiragana",
+          "guide": "cjk"
+        },
+        {
+          "char": "く",
+          "codepoint": "U+304F",
+          "category": "hiragana",
+          "guide": "cjk"
+        },
+        {
+          "char": "け",
+          "codepoint": "U+3051",
+          "category": "hiragana",
+          "guide": "cjk"
+        },
+        {
+          "char": "こ",
+          "codepoint": "U+3053",
+          "category": "hiragana",
+          "guide": "cjk"
+        },
+        {
+          "char": "さ",
+          "codepoint": "U+3055",
+          "category": "hiragana",
+          "guide": "cjk"
+        },
+        {
+          "char": "し",
+          "codepoint": "U+3057",
+          "category": "hiragana",
+          "guide": "cjk"
+        },
+        {
+          "char": "す",
+          "codepoint": "U+3059",
+          "category": "hiragana",
+          "guide": "cjk"
+        },
+        {
+          "char": "せ",
+          "codepoint": "U+305B",
+          "category": "hiragana",
+          "guide": "cjk"
+        },
+        {
+          "char": "そ",
+          "codepoint": "U+305D",
+          "category": "hiragana",
+          "guide": "cjk"
+        },
+        {
+          "char": "た",
+          "codepoint": "U+305F",
+          "category": "hiragana",
+          "guide": "cjk"
+        },
+        {
+          "char": "ち",
+          "codepoint": "U+3061",
+          "category": "hiragana",
+          "guide": "cjk"
+        },
+        {
+          "char": "つ",
+          "codepoint": "U+3064",
+          "category": "hiragana",
+          "guide": "cjk"
+        },
+        {
+          "char": "て",
+          "codepoint": "U+3066",
+          "category": "hiragana",
+          "guide": "cjk"
+        },
+        {
+          "char": "と",
+          "codepoint": "U+3068",
+          "category": "hiragana",
+          "guide": "cjk"
+        },
+        {
+          "char": "な",
+          "codepoint": "U+306A",
+          "category": "hiragana",
+          "guide": "cjk"
+        },
+        {
+          "char": "に",
+          "codepoint": "U+306B",
+          "category": "hiragana",
+          "guide": "cjk"
+        },
+        {
+          "char": "ぬ",
+          "codepoint": "U+306C",
+          "category": "hiragana",
+          "guide": "cjk"
+        },
+        {
+          "char": "ね",
+          "codepoint": "U+306D",
+          "category": "hiragana",
+          "guide": "cjk"
+        },
+        {
+          "char": "の",
+          "codepoint": "U+306E",
+          "category": "hiragana",
+          "guide": "cjk"
+        },
+        {
+          "char": "は",
+          "codepoint": "U+306F",
+          "category": "hiragana",
+          "guide": "cjk"
+        },
+        {
+          "char": "ひ",
+          "codepoint": "U+3072",
+          "category": "hiragana",
+          "guide": "cjk"
+        },
+        {
+          "char": "ふ",
+          "codepoint": "U+3075",
+          "category": "hiragana",
+          "guide": "cjk"
+        },
+        {
+          "char": "へ",
+          "codepoint": "U+3078",
+          "category": "hiragana",
+          "guide": "cjk"
+        },
+        {
+          "char": "ほ",
+          "codepoint": "U+307B",
+          "category": "hiragana",
+          "guide": "cjk"
+        },
+        {
+          "char": "ま",
+          "codepoint": "U+307E",
+          "category": "hiragana",
+          "guide": "cjk"
+        },
+        {
+          "char": "み",
+          "codepoint": "U+307F",
+          "category": "hiragana",
+          "guide": "cjk"
+        },
+        {
+          "char": "む",
+          "codepoint": "U+3080",
+          "category": "hiragana",
+          "guide": "cjk"
+        },
+        {
+          "char": "め",
+          "codepoint": "U+3081",
+          "category": "hiragana",
+          "guide": "cjk"
+        },
+        {
+          "char": "も",
+          "codepoint": "U+3082",
+          "category": "hiragana",
+          "guide": "cjk"
+        },
+        {
+          "char": "や",
+          "codepoint": "U+3084",
+          "category": "hiragana",
+          "guide": "cjk"
+        },
+        {
+          "char": "ゆ",
+          "codepoint": "U+3086",
+          "category": "hiragana",
+          "guide": "cjk"
+        },
+        {
+          "char": "よ",
+          "codepoint": "U+3088",
+          "category": "hiragana",
+          "guide": "cjk"
+        },
+        {
+          "char": "ら",
+          "codepoint": "U+3089",
+          "category": "hiragana",
+          "guide": "cjk"
+        },
+        {
+          "char": "り",
+          "codepoint": "U+308A",
+          "category": "hiragana",
+          "guide": "cjk"
+        },
+        {
+          "char": "る",
+          "codepoint": "U+308B",
+          "category": "hiragana",
+          "guide": "cjk"
+        },
+        {
+          "char": "れ",
+          "codepoint": "U+308C",
+          "category": "hiragana",
+          "guide": "cjk"
+        },
+        {
+          "char": "ろ",
+          "codepoint": "U+308D",
+          "category": "hiragana",
+          "guide": "cjk"
+        },
+        {
+          "char": "わ",
+          "codepoint": "U+308F",
+          "category": "hiragana",
+          "guide": "cjk"
+        },
+        {
+          "char": "を",
+          "codepoint": "U+3092",
+          "category": "hiragana",
+          "guide": "cjk"
+        },
+        {
+          "char": "ん",
+          "codepoint": "U+3093",
+          "category": "hiragana",
+          "guide": "cjk"
+        },
+        {
+          "char": "が",
+          "codepoint": "U+304C",
+          "category": "hiragana",
+          "guide": "cjk"
+        },
+        {
+          "char": "ぎ",
+          "codepoint": "U+304E",
+          "category": "hiragana",
+          "guide": "cjk"
+        },
+        {
+          "char": "ぐ",
+          "codepoint": "U+3050",
+          "category": "hiragana",
+          "guide": "cjk"
+        },
+        {
+          "char": "げ",
+          "codepoint": "U+3052",
+          "category": "hiragana",
+          "guide": "cjk"
+        },
+        {
+          "char": "ご",
+          "codepoint": "U+3054",
+          "category": "hiragana",
+          "guide": "cjk"
+        },
+        {
+          "char": "ざ",
+          "codepoint": "U+3056",
+          "category": "hiragana",
+          "guide": "cjk"
+        },
+        {
+          "char": "じ",
+          "codepoint": "U+3058",
+          "category": "hiragana",
+          "guide": "cjk"
+        },
+        {
+          "char": "ず",
+          "codepoint": "U+305A",
+          "category": "hiragana",
+          "guide": "cjk"
+        },
+        {
+          "char": "ぜ",
+          "codepoint": "U+305C",
+          "category": "hiragana",
+          "guide": "cjk"
+        },
+        {
+          "char": "ぞ",
+          "codepoint": "U+305E",
+          "category": "hiragana",
+          "guide": "cjk"
+        },
+        {
+          "char": "だ",
+          "codepoint": "U+3060",
+          "category": "hiragana",
+          "guide": "cjk"
+        },
+        {
+          "char": "ぢ",
+          "codepoint": "U+3062",
+          "category": "hiragana",
+          "guide": "cjk"
+        },
+        {
+          "char": "づ",
+          "codepoint": "U+3065",
+          "category": "hiragana",
+          "guide": "cjk"
+        },
+        {
+          "char": "で",
+          "codepoint": "U+3067",
+          "category": "hiragana",
+          "guide": "cjk"
+        },
+        {
+          "char": "ど",
+          "codepoint": "U+3069",
+          "category": "hiragana",
+          "guide": "cjk"
+        },
+        {
+          "char": "ば",
+          "codepoint": "U+3070",
+          "category": "hiragana",
+          "guide": "cjk"
+        },
+        {
+          "char": "び",
+          "codepoint": "U+3073",
+          "category": "hiragana",
+          "guide": "cjk"
+        },
+        {
+          "char": "ぶ",
+          "codepoint": "U+3076",
+          "category": "hiragana",
+          "guide": "cjk"
+        },
+        {
+          "char": "べ",
+          "codepoint": "U+3079",
+          "category": "hiragana",
+          "guide": "cjk"
+        },
+        {
+          "char": "ぼ",
+          "codepoint": "U+307C",
+          "category": "hiragana",
+          "guide": "cjk"
+        },
+        {
+          "char": "ぱ",
+          "codepoint": "U+3071",
+          "category": "hiragana",
+          "guide": "cjk"
+        },
+        {
+          "char": "ぴ",
+          "codepoint": "U+3074",
+          "category": "hiragana",
+          "guide": "cjk"
+        },
+        {
+          "char": "ぷ",
+          "codepoint": "U+3077",
+          "category": "hiragana",
+          "guide": "cjk"
+        },
+        {
+          "char": "ぺ",
+          "codepoint": "U+307A",
+          "category": "hiragana",
+          "guide": "cjk"
+        },
+        {
+          "char": "ぽ",
+          "codepoint": "U+307D",
+          "category": "hiragana",
+          "guide": "cjk"
+        },
+        {
+          "char": "ぁ",
+          "codepoint": "U+3041",
+          "category": "hiragana",
+          "guide": "cjk"
+        },
+        {
+          "char": "ぃ",
+          "codepoint": "U+3043",
+          "category": "hiragana",
+          "guide": "cjk"
+        },
+        {
+          "char": "ぅ",
+          "codepoint": "U+3045",
+          "category": "hiragana",
+          "guide": "cjk"
+        },
+        {
+          "char": "ぇ",
+          "codepoint": "U+3047",
+          "category": "hiragana",
+          "guide": "cjk"
+        },
+        {
+          "char": "ぉ",
+          "codepoint": "U+3049",
+          "category": "hiragana",
+          "guide": "cjk"
+        },
+        {
+          "char": "っ",
+          "codepoint": "U+3063",
+          "category": "hiragana",
+          "guide": "cjk"
+        },
+        {
+          "char": "ゃ",
+          "codepoint": "U+3083",
+          "category": "hiragana",
+          "guide": "cjk"
+        },
+        {
+          "char": "ゅ",
+          "codepoint": "U+3085",
+          "category": "hiragana",
+          "guide": "cjk"
+        },
+        {
+          "char": "ょ",
+          "codepoint": "U+3087",
+          "category": "hiragana",
+          "guide": "cjk"
+        },
+        {
+          "char": "ゎ",
+          "codepoint": "U+308E",
+          "category": "hiragana",
+          "guide": "cjk"
+        },
+        {
+          "char": "ー",
+          "codepoint": "U+30FC",
+          "category": "hiragana",
+          "guide": "cjk"
+        }
+      ]
+    },
+    {
+      "id": "katakana",
+      "label": "カタカナ",
+      "count": 82,
+      "chars": [
+        {
+          "char": "ア",
+          "codepoint": "U+30A2",
+          "category": "katakana",
+          "guide": "cjk"
+        },
+        {
+          "char": "イ",
+          "codepoint": "U+30A4",
+          "category": "katakana",
+          "guide": "cjk"
+        },
+        {
+          "char": "ウ",
+          "codepoint": "U+30A6",
+          "category": "katakana",
+          "guide": "cjk"
+        },
+        {
+          "char": "エ",
+          "codepoint": "U+30A8",
+          "category": "katakana",
+          "guide": "cjk"
+        },
+        {
+          "char": "オ",
+          "codepoint": "U+30AA",
+          "category": "katakana",
+          "guide": "cjk"
+        },
+        {
+          "char": "カ",
+          "codepoint": "U+30AB",
+          "category": "katakana",
+          "guide": "cjk"
+        },
+        {
+          "char": "キ",
+          "codepoint": "U+30AD",
+          "category": "katakana",
+          "guide": "cjk"
+        },
+        {
+          "char": "ク",
+          "codepoint": "U+30AF",
+          "category": "katakana",
+          "guide": "cjk"
+        },
+        {
+          "char": "ケ",
+          "codepoint": "U+30B1",
+          "category": "katakana",
+          "guide": "cjk"
+        },
+        {
+          "char": "コ",
+          "codepoint": "U+30B3",
+          "category": "katakana",
+          "guide": "cjk"
+        },
+        {
+          "char": "サ",
+          "codepoint": "U+30B5",
+          "category": "katakana",
+          "guide": "cjk"
+        },
+        {
+          "char": "シ",
+          "codepoint": "U+30B7",
+          "category": "katakana",
+          "guide": "cjk"
+        },
+        {
+          "char": "ス",
+          "codepoint": "U+30B9",
+          "category": "katakana",
+          "guide": "cjk"
+        },
+        {
+          "char": "セ",
+          "codepoint": "U+30BB",
+          "category": "katakana",
+          "guide": "cjk"
+        },
+        {
+          "char": "ソ",
+          "codepoint": "U+30BD",
+          "category": "katakana",
+          "guide": "cjk"
+        },
+        {
+          "char": "タ",
+          "codepoint": "U+30BF",
+          "category": "katakana",
+          "guide": "cjk"
+        },
+        {
+          "char": "チ",
+          "codepoint": "U+30C1",
+          "category": "katakana",
+          "guide": "cjk"
+        },
+        {
+          "char": "ツ",
+          "codepoint": "U+30C4",
+          "category": "katakana",
+          "guide": "cjk"
+        },
+        {
+          "char": "テ",
+          "codepoint": "U+30C6",
+          "category": "katakana",
+          "guide": "cjk"
+        },
+        {
+          "char": "ト",
+          "codepoint": "U+30C8",
+          "category": "katakana",
+          "guide": "cjk"
+        },
+        {
+          "char": "ナ",
+          "codepoint": "U+30CA",
+          "category": "katakana",
+          "guide": "cjk"
+        },
+        {
+          "char": "ニ",
+          "codepoint": "U+30CB",
+          "category": "katakana",
+          "guide": "cjk"
+        },
+        {
+          "char": "ヌ",
+          "codepoint": "U+30CC",
+          "category": "katakana",
+          "guide": "cjk"
+        },
+        {
+          "char": "ネ",
+          "codepoint": "U+30CD",
+          "category": "katakana",
+          "guide": "cjk"
+        },
+        {
+          "char": "ノ",
+          "codepoint": "U+30CE",
+          "category": "katakana",
+          "guide": "cjk"
+        },
+        {
+          "char": "ハ",
+          "codepoint": "U+30CF",
+          "category": "katakana",
+          "guide": "cjk"
+        },
+        {
+          "char": "ヒ",
+          "codepoint": "U+30D2",
+          "category": "katakana",
+          "guide": "cjk"
+        },
+        {
+          "char": "フ",
+          "codepoint": "U+30D5",
+          "category": "katakana",
+          "guide": "cjk"
+        },
+        {
+          "char": "ヘ",
+          "codepoint": "U+30D8",
+          "category": "katakana",
+          "guide": "cjk"
+        },
+        {
+          "char": "ホ",
+          "codepoint": "U+30DB",
+          "category": "katakana",
+          "guide": "cjk"
+        },
+        {
+          "char": "マ",
+          "codepoint": "U+30DE",
+          "category": "katakana",
+          "guide": "cjk"
+        },
+        {
+          "char": "ミ",
+          "codepoint": "U+30DF",
+          "category": "katakana",
+          "guide": "cjk"
+        },
+        {
+          "char": "ム",
+          "codepoint": "U+30E0",
+          "category": "katakana",
+          "guide": "cjk"
+        },
+        {
+          "char": "メ",
+          "codepoint": "U+30E1",
+          "category": "katakana",
+          "guide": "cjk"
+        },
+        {
+          "char": "モ",
+          "codepoint": "U+30E2",
+          "category": "katakana",
+          "guide": "cjk"
+        },
+        {
+          "char": "ヤ",
+          "codepoint": "U+30E4",
+          "category": "katakana",
+          "guide": "cjk"
+        },
+        {
+          "char": "ユ",
+          "codepoint": "U+30E6",
+          "category": "katakana",
+          "guide": "cjk"
+        },
+        {
+          "char": "ヨ",
+          "codepoint": "U+30E8",
+          "category": "katakana",
+          "guide": "cjk"
+        },
+        {
+          "char": "ラ",
+          "codepoint": "U+30E9",
+          "category": "katakana",
+          "guide": "cjk"
+        },
+        {
+          "char": "リ",
+          "codepoint": "U+30EA",
+          "category": "katakana",
+          "guide": "cjk"
+        },
+        {
+          "char": "ル",
+          "codepoint": "U+30EB",
+          "category": "katakana",
+          "guide": "cjk"
+        },
+        {
+          "char": "レ",
+          "codepoint": "U+30EC",
+          "category": "katakana",
+          "guide": "cjk"
+        },
+        {
+          "char": "ロ",
+          "codepoint": "U+30ED",
+          "category": "katakana",
+          "guide": "cjk"
+        },
+        {
+          "char": "ワ",
+          "codepoint": "U+30EF",
+          "category": "katakana",
+          "guide": "cjk"
+        },
+        {
+          "char": "ヲ",
+          "codepoint": "U+30F2",
+          "category": "katakana",
+          "guide": "cjk"
+        },
+        {
+          "char": "ン",
+          "codepoint": "U+30F3",
+          "category": "katakana",
+          "guide": "cjk"
+        },
+        {
+          "char": "ガ",
+          "codepoint": "U+30AC",
+          "category": "katakana",
+          "guide": "cjk"
+        },
+        {
+          "char": "ギ",
+          "codepoint": "U+30AE",
+          "category": "katakana",
+          "guide": "cjk"
+        },
+        {
+          "char": "グ",
+          "codepoint": "U+30B0",
+          "category": "katakana",
+          "guide": "cjk"
+        },
+        {
+          "char": "ゲ",
+          "codepoint": "U+30B2",
+          "category": "katakana",
+          "guide": "cjk"
+        },
+        {
+          "char": "ゴ",
+          "codepoint": "U+30B4",
+          "category": "katakana",
+          "guide": "cjk"
+        },
+        {
+          "char": "ザ",
+          "codepoint": "U+30B6",
+          "category": "katakana",
+          "guide": "cjk"
+        },
+        {
+          "char": "ジ",
+          "codepoint": "U+30B8",
+          "category": "katakana",
+          "guide": "cjk"
+        },
+        {
+          "char": "ズ",
+          "codepoint": "U+30BA",
+          "category": "katakana",
+          "guide": "cjk"
+        },
+        {
+          "char": "ゼ",
+          "codepoint": "U+30BC",
+          "category": "katakana",
+          "guide": "cjk"
+        },
+        {
+          "char": "ゾ",
+          "codepoint": "U+30BE",
+          "category": "katakana",
+          "guide": "cjk"
+        },
+        {
+          "char": "ダ",
+          "codepoint": "U+30C0",
+          "category": "katakana",
+          "guide": "cjk"
+        },
+        {
+          "char": "ヂ",
+          "codepoint": "U+30C2",
+          "category": "katakana",
+          "guide": "cjk"
+        },
+        {
+          "char": "ヅ",
+          "codepoint": "U+30C5",
+          "category": "katakana",
+          "guide": "cjk"
+        },
+        {
+          "char": "デ",
+          "codepoint": "U+30C7",
+          "category": "katakana",
+          "guide": "cjk"
+        },
+        {
+          "char": "ド",
+          "codepoint": "U+30C9",
+          "category": "katakana",
+          "guide": "cjk"
+        },
+        {
+          "char": "バ",
+          "codepoint": "U+30D0",
+          "category": "katakana",
+          "guide": "cjk"
+        },
+        {
+          "char": "ビ",
+          "codepoint": "U+30D3",
+          "category": "katakana",
+          "guide": "cjk"
+        },
+        {
+          "char": "ブ",
+          "codepoint": "U+30D6",
+          "category": "katakana",
+          "guide": "cjk"
+        },
+        {
+          "char": "ベ",
+          "codepoint": "U+30D9",
+          "category": "katakana",
+          "guide": "cjk"
+        },
+        {
+          "char": "ボ",
+          "codepoint": "U+30DC",
+          "category": "katakana",
+          "guide": "cjk"
+        },
+        {
+          "char": "パ",
+          "codepoint": "U+30D1",
+          "category": "katakana",
+          "guide": "cjk"
+        },
+        {
+          "char": "ピ",
+          "codepoint": "U+30D4",
+          "category": "katakana",
+          "guide": "cjk"
+        },
+        {
+          "char": "プ",
+          "codepoint": "U+30D7",
+          "category": "katakana",
+          "guide": "cjk"
+        },
+        {
+          "char": "ペ",
+          "codepoint": "U+30DA",
+          "category": "katakana",
+          "guide": "cjk"
+        },
+        {
+          "char": "ポ",
+          "codepoint": "U+30DD",
+          "category": "katakana",
+          "guide": "cjk"
+        },
+        {
+          "char": "ァ",
+          "codepoint": "U+30A1",
+          "category": "katakana",
+          "guide": "cjk"
+        },
+        {
+          "char": "ィ",
+          "codepoint": "U+30A3",
+          "category": "katakana",
+          "guide": "cjk"
+        },
+        {
+          "char": "ゥ",
+          "codepoint": "U+30A5",
+          "category": "katakana",
+          "guide": "cjk"
+        },
+        {
+          "char": "ェ",
+          "codepoint": "U+30A7",
+          "category": "katakana",
+          "guide": "cjk"
+        },
+        {
+          "char": "ォ",
+          "codepoint": "U+30A9",
+          "category": "katakana",
+          "guide": "cjk"
+        },
+        {
+          "char": "ッ",
+          "codepoint": "U+30C3",
+          "category": "katakana",
+          "guide": "cjk"
+        },
+        {
+          "char": "ャ",
+          "codepoint": "U+30E3",
+          "category": "katakana",
+          "guide": "cjk"
+        },
+        {
+          "char": "ュ",
+          "codepoint": "U+30E5",
+          "category": "katakana",
+          "guide": "cjk"
+        },
+        {
+          "char": "ョ",
+          "codepoint": "U+30E7",
+          "category": "katakana",
+          "guide": "cjk"
+        },
+        {
+          "char": "ヮ",
+          "codepoint": "U+30EE",
+          "category": "katakana",
+          "guide": "cjk"
+        },
+        {
+          "char": "ヴ",
+          "codepoint": "U+30F4",
+          "category": "katakana",
+          "guide": "cjk"
+        }
+      ]
+    },
+    {
+      "id": "latin_upper",
+      "label": "英大文字",
+      "count": 26,
+      "chars": [
+        {
+          "char": "A",
+          "codepoint": "U+0041",
+          "category": "latin_upper",
+          "guide": "latin"
+        },
+        {
+          "char": "B",
+          "codepoint": "U+0042",
+          "category": "latin_upper",
+          "guide": "latin"
+        },
+        {
+          "char": "C",
+          "codepoint": "U+0043",
+          "category": "latin_upper",
+          "guide": "latin"
+        },
+        {
+          "char": "D",
+          "codepoint": "U+0044",
+          "category": "latin_upper",
+          "guide": "latin"
+        },
+        {
+          "char": "E",
+          "codepoint": "U+0045",
+          "category": "latin_upper",
+          "guide": "latin"
+        },
+        {
+          "char": "F",
+          "codepoint": "U+0046",
+          "category": "latin_upper",
+          "guide": "latin"
+        },
+        {
+          "char": "G",
+          "codepoint": "U+0047",
+          "category": "latin_upper",
+          "guide": "latin"
+        },
+        {
+          "char": "H",
+          "codepoint": "U+0048",
+          "category": "latin_upper",
+          "guide": "latin"
+        },
+        {
+          "char": "I",
+          "codepoint": "U+0049",
+          "category": "latin_upper",
+          "guide": "latin"
+        },
+        {
+          "char": "J",
+          "codepoint": "U+004A",
+          "category": "latin_upper",
+          "guide": "latin"
+        },
+        {
+          "char": "K",
+          "codepoint": "U+004B",
+          "category": "latin_upper",
+          "guide": "latin"
+        },
+        {
+          "char": "L",
+          "codepoint": "U+004C",
+          "category": "latin_upper",
+          "guide": "latin"
+        },
+        {
+          "char": "M",
+          "codepoint": "U+004D",
+          "category": "latin_upper",
+          "guide": "latin"
+        },
+        {
+          "char": "N",
+          "codepoint": "U+004E",
+          "category": "latin_upper",
+          "guide": "latin"
+        },
+        {
+          "char": "O",
+          "codepoint": "U+004F",
+          "category": "latin_upper",
+          "guide": "latin"
+        },
+        {
+          "char": "P",
+          "codepoint": "U+0050",
+          "category": "latin_upper",
+          "guide": "latin"
+        },
+        {
+          "char": "Q",
+          "codepoint": "U+0051",
+          "category": "latin_upper",
+          "guide": "latin"
+        },
+        {
+          "char": "R",
+          "codepoint": "U+0052",
+          "category": "latin_upper",
+          "guide": "latin"
+        },
+        {
+          "char": "S",
+          "codepoint": "U+0053",
+          "category": "latin_upper",
+          "guide": "latin"
+        },
+        {
+          "char": "T",
+          "codepoint": "U+0054",
+          "category": "latin_upper",
+          "guide": "latin"
+        },
+        {
+          "char": "U",
+          "codepoint": "U+0055",
+          "category": "latin_upper",
+          "guide": "latin"
+        },
+        {
+          "char": "V",
+          "codepoint": "U+0056",
+          "category": "latin_upper",
+          "guide": "latin"
+        },
+        {
+          "char": "W",
+          "codepoint": "U+0057",
+          "category": "latin_upper",
+          "guide": "latin"
+        },
+        {
+          "char": "X",
+          "codepoint": "U+0058",
+          "category": "latin_upper",
+          "guide": "latin"
+        },
+        {
+          "char": "Y",
+          "codepoint": "U+0059",
+          "category": "latin_upper",
+          "guide": "latin"
+        },
+        {
+          "char": "Z",
+          "codepoint": "U+005A",
+          "category": "latin_upper",
+          "guide": "latin"
+        }
+      ]
+    },
+    {
+      "id": "latin_lower",
+      "label": "英小文字",
+      "count": 26,
+      "chars": [
+        {
+          "char": "a",
+          "codepoint": "U+0061",
+          "category": "latin_lower",
+          "guide": "latin"
+        },
+        {
+          "char": "b",
+          "codepoint": "U+0062",
+          "category": "latin_lower",
+          "guide": "latin"
+        },
+        {
+          "char": "c",
+          "codepoint": "U+0063",
+          "category": "latin_lower",
+          "guide": "latin"
+        },
+        {
+          "char": "d",
+          "codepoint": "U+0064",
+          "category": "latin_lower",
+          "guide": "latin"
+        },
+        {
+          "char": "e",
+          "codepoint": "U+0065",
+          "category": "latin_lower",
+          "guide": "latin"
+        },
+        {
+          "char": "f",
+          "codepoint": "U+0066",
+          "category": "latin_lower",
+          "guide": "latin"
+        },
+        {
+          "char": "g",
+          "codepoint": "U+0067",
+          "category": "latin_lower",
+          "guide": "latin"
+        },
+        {
+          "char": "h",
+          "codepoint": "U+0068",
+          "category": "latin_lower",
+          "guide": "latin"
+        },
+        {
+          "char": "i",
+          "codepoint": "U+0069",
+          "category": "latin_lower",
+          "guide": "latin"
+        },
+        {
+          "char": "j",
+          "codepoint": "U+006A",
+          "category": "latin_lower",
+          "guide": "latin"
+        },
+        {
+          "char": "k",
+          "codepoint": "U+006B",
+          "category": "latin_lower",
+          "guide": "latin"
+        },
+        {
+          "char": "l",
+          "codepoint": "U+006C",
+          "category": "latin_lower",
+          "guide": "latin"
+        },
+        {
+          "char": "m",
+          "codepoint": "U+006D",
+          "category": "latin_lower",
+          "guide": "latin"
+        },
+        {
+          "char": "n",
+          "codepoint": "U+006E",
+          "category": "latin_lower",
+          "guide": "latin"
+        },
+        {
+          "char": "o",
+          "codepoint": "U+006F",
+          "category": "latin_lower",
+          "guide": "latin"
+        },
+        {
+          "char": "p",
+          "codepoint": "U+0070",
+          "category": "latin_lower",
+          "guide": "latin"
+        },
+        {
+          "char": "q",
+          "codepoint": "U+0071",
+          "category": "latin_lower",
+          "guide": "latin"
+        },
+        {
+          "char": "r",
+          "codepoint": "U+0072",
+          "category": "latin_lower",
+          "guide": "latin"
+        },
+        {
+          "char": "s",
+          "codepoint": "U+0073",
+          "category": "latin_lower",
+          "guide": "latin"
+        },
+        {
+          "char": "t",
+          "codepoint": "U+0074",
+          "category": "latin_lower",
+          "guide": "latin"
+        },
+        {
+          "char": "u",
+          "codepoint": "U+0075",
+          "category": "latin_lower",
+          "guide": "latin"
+        },
+        {
+          "char": "v",
+          "codepoint": "U+0076",
+          "category": "latin_lower",
+          "guide": "latin"
+        },
+        {
+          "char": "w",
+          "codepoint": "U+0077",
+          "category": "latin_lower",
+          "guide": "latin"
+        },
+        {
+          "char": "x",
+          "codepoint": "U+0078",
+          "category": "latin_lower",
+          "guide": "latin"
+        },
+        {
+          "char": "y",
+          "codepoint": "U+0079",
+          "category": "latin_lower",
+          "guide": "latin"
+        },
+        {
+          "char": "z",
+          "codepoint": "U+007A",
+          "category": "latin_lower",
+          "guide": "latin"
+        }
+      ]
+    },
+    {
+      "id": "digits",
+      "label": "数字",
+      "count": 10,
+      "chars": [
+        {
+          "char": "0",
+          "codepoint": "U+0030",
+          "category": "digits",
+          "guide": "latin"
+        },
+        {
+          "char": "1",
+          "codepoint": "U+0031",
+          "category": "digits",
+          "guide": "latin"
+        },
+        {
+          "char": "2",
+          "codepoint": "U+0032",
+          "category": "digits",
+          "guide": "latin"
+        },
+        {
+          "char": "3",
+          "codepoint": "U+0033",
+          "category": "digits",
+          "guide": "latin"
+        },
+        {
+          "char": "4",
+          "codepoint": "U+0034",
+          "category": "digits",
+          "guide": "latin"
+        },
+        {
+          "char": "5",
+          "codepoint": "U+0035",
+          "category": "digits",
+          "guide": "latin"
+        },
+        {
+          "char": "6",
+          "codepoint": "U+0036",
+          "category": "digits",
+          "guide": "latin"
+        },
+        {
+          "char": "7",
+          "codepoint": "U+0037",
+          "category": "digits",
+          "guide": "latin"
+        },
+        {
+          "char": "8",
+          "codepoint": "U+0038",
+          "category": "digits",
+          "guide": "latin"
+        },
+        {
+          "char": "9",
+          "codepoint": "U+0039",
+          "category": "digits",
+          "guide": "latin"
+        }
+      ]
+    },
+    {
+      "id": "punctuation",
+      "label": "句読点・記号",
+      "count": 55,
+      "chars": [
+        {
+          "char": "、",
+          "codepoint": "U+3001",
+          "category": "punctuation",
+          "guide": "symbol"
+        },
+        {
+          "char": "。",
+          "codepoint": "U+3002",
+          "category": "punctuation",
+          "guide": "symbol"
+        },
+        {
+          "char": "・",
+          "codepoint": "U+30FB",
+          "category": "punctuation",
+          "guide": "symbol"
+        },
+        {
+          "char": "：",
+          "codepoint": "U+FF1A",
+          "category": "punctuation",
+          "guide": "symbol"
+        },
+        {
+          "char": "；",
+          "codepoint": "U+FF1B",
+          "category": "punctuation",
+          "guide": "symbol"
+        },
+        {
+          "char": "？",
+          "codepoint": "U+FF1F",
+          "category": "punctuation",
+          "guide": "symbol"
+        },
+        {
+          "char": "！",
+          "codepoint": "U+FF01",
+          "category": "punctuation",
+          "guide": "symbol"
+        },
+        {
+          "char": "「",
+          "codepoint": "U+300C",
+          "category": "punctuation",
+          "guide": "symbol"
+        },
+        {
+          "char": "」",
+          "codepoint": "U+300D",
+          "category": "punctuation",
+          "guide": "symbol"
+        },
+        {
+          "char": "『",
+          "codepoint": "U+300E",
+          "category": "punctuation",
+          "guide": "symbol"
+        },
+        {
+          "char": "』",
+          "codepoint": "U+300F",
+          "category": "punctuation",
+          "guide": "symbol"
+        },
+        {
+          "char": "（",
+          "codepoint": "U+FF08",
+          "category": "punctuation",
+          "guide": "symbol"
+        },
+        {
+          "char": "）",
+          "codepoint": "U+FF09",
+          "category": "punctuation",
+          "guide": "symbol"
+        },
+        {
+          "char": "［",
+          "codepoint": "U+FF3B",
+          "category": "punctuation",
+          "guide": "symbol"
+        },
+        {
+          "char": "］",
+          "codepoint": "U+FF3D",
+          "category": "punctuation",
+          "guide": "symbol"
+        },
+        {
+          "char": "【",
+          "codepoint": "U+3010",
+          "category": "punctuation",
+          "guide": "symbol"
+        },
+        {
+          "char": "】",
+          "codepoint": "U+3011",
+          "category": "punctuation",
+          "guide": "symbol"
+        },
+        {
+          "char": "〜",
+          "codepoint": "U+301C",
+          "category": "punctuation",
+          "guide": "symbol"
+        },
+        {
+          "char": "…",
+          "codepoint": "U+2026",
+          "category": "punctuation",
+          "guide": "symbol"
+        },
+        {
+          "char": "―",
+          "codepoint": "U+2015",
+          "category": "punctuation",
+          "guide": "symbol"
+        },
+        {
+          "char": "々",
+          "codepoint": "U+3005",
+          "category": "punctuation",
+          "guide": "symbol"
+        },
+        {
+          "char": "〆",
+          "codepoint": "U+3006",
+          "category": "punctuation",
+          "guide": "symbol"
+        },
+        {
+          "char": ".",
+          "codepoint": "U+002E",
+          "category": "punctuation",
+          "guide": "symbol"
+        },
+        {
+          "char": ",",
+          "codepoint": "U+002C",
+          "category": "punctuation",
+          "guide": "symbol"
+        },
+        {
+          "char": ":",
+          "codepoint": "U+003A",
+          "category": "punctuation",
+          "guide": "symbol"
+        },
+        {
+          "char": ";",
+          "codepoint": "U+003B",
+          "category": "punctuation",
+          "guide": "symbol"
+        },
+        {
+          "char": "?",
+          "codepoint": "U+003F",
+          "category": "punctuation",
+          "guide": "symbol"
+        },
+        {
+          "char": "!",
+          "codepoint": "U+0021",
+          "category": "punctuation",
+          "guide": "symbol"
+        },
+        {
+          "char": "(",
+          "codepoint": "U+0028",
+          "category": "punctuation",
+          "guide": "symbol"
+        },
+        {
+          "char": ")",
+          "codepoint": "U+0029",
+          "category": "punctuation",
+          "guide": "symbol"
+        },
+        {
+          "char": "[",
+          "codepoint": "U+005B",
+          "category": "punctuation",
+          "guide": "symbol"
+        },
+        {
+          "char": "]",
+          "codepoint": "U+005D",
+          "category": "punctuation",
+          "guide": "symbol"
+        },
+        {
+          "char": "/",
+          "codepoint": "U+002F",
+          "category": "punctuation",
+          "guide": "symbol"
+        },
+        {
+          "char": "+",
+          "codepoint": "U+002B",
+          "category": "punctuation",
+          "guide": "symbol"
+        },
+        {
+          "char": "-",
+          "codepoint": "U+002D",
+          "category": "punctuation",
+          "guide": "symbol"
+        },
+        {
+          "char": "=",
+          "codepoint": "U+003D",
+          "category": "punctuation",
+          "guide": "symbol"
+        },
+        {
+          "char": "*",
+          "codepoint": "U+002A",
+          "category": "punctuation",
+          "guide": "symbol"
+        },
+        {
+          "char": "%",
+          "codepoint": "U+0025",
+          "category": "punctuation",
+          "guide": "symbol"
+        },
+        {
+          "char": "&",
+          "codepoint": "U+0026",
+          "category": "punctuation",
+          "guide": "symbol"
+        },
+        {
+          "char": "#",
+          "codepoint": "U+0023",
+          "category": "punctuation",
+          "guide": "symbol"
+        },
+        {
+          "char": "@",
+          "codepoint": "U+0040",
+          "category": "punctuation",
+          "guide": "symbol"
+        },
+        {
+          "char": "~",
+          "codepoint": "U+007E",
+          "category": "punctuation",
+          "guide": "symbol"
+        },
+        {
+          "char": "'",
+          "codepoint": "U+0027",
+          "category": "punctuation",
+          "guide": "symbol"
+        },
+        {
+          "char": "\"",
+          "codepoint": "U+0022",
+          "category": "punctuation",
+          "guide": "symbol"
+        },
+        {
+          "char": "￥",
+          "codepoint": "U+FFE5",
+          "category": "punctuation",
+          "guide": "symbol"
+        },
+        {
+          "char": "¥",
+          "codepoint": "U+00A5",
+          "category": "punctuation",
+          "guide": "symbol"
+        },
+        {
+          "char": "→",
+          "codepoint": "U+2192",
+          "category": "punctuation",
+          "guide": "symbol"
+        },
+        {
+          "char": "←",
+          "codepoint": "U+2190",
+          "category": "punctuation",
+          "guide": "symbol"
+        },
+        {
+          "char": "↑",
+          "codepoint": "U+2191",
+          "category": "punctuation",
+          "guide": "symbol"
+        },
+        {
+          "char": "↓",
+          "codepoint": "U+2193",
+          "category": "punctuation",
+          "guide": "symbol"
+        },
+        {
+          "char": "★",
+          "codepoint": "U+2605",
+          "category": "punctuation",
+          "guide": "symbol"
+        },
+        {
+          "char": "☆",
+          "codepoint": "U+2606",
+          "category": "punctuation",
+          "guide": "symbol"
+        },
+        {
+          "char": "○",
+          "codepoint": "U+25CB",
+          "category": "punctuation",
+          "guide": "symbol"
+        },
+        {
+          "char": "●",
+          "codepoint": "U+25CF",
+          "category": "punctuation",
+          "guide": "symbol"
+        },
+        {
+          "char": "♪",
+          "codepoint": "U+266A",
+          "category": "punctuation",
+          "guide": "symbol"
+        }
+      ]
+    }
+  ],
+  "chars": [
+    {
+      "char": "あ",
+      "codepoint": "U+3042",
+      "category": "hiragana",
+      "guide": "cjk"
+    },
+    {
+      "char": "い",
+      "codepoint": "U+3044",
+      "category": "hiragana",
+      "guide": "cjk"
+    },
+    {
+      "char": "う",
+      "codepoint": "U+3046",
+      "category": "hiragana",
+      "guide": "cjk"
+    },
+    {
+      "char": "え",
+      "codepoint": "U+3048",
+      "category": "hiragana",
+      "guide": "cjk"
+    },
+    {
+      "char": "お",
+      "codepoint": "U+304A",
+      "category": "hiragana",
+      "guide": "cjk"
+    },
+    {
+      "char": "か",
+      "codepoint": "U+304B",
+      "category": "hiragana",
+      "guide": "cjk"
+    },
+    {
+      "char": "き",
+      "codepoint": "U+304D",
+      "category": "hiragana",
+      "guide": "cjk"
+    },
+    {
+      "char": "く",
+      "codepoint": "U+304F",
+      "category": "hiragana",
+      "guide": "cjk"
+    },
+    {
+      "char": "け",
+      "codepoint": "U+3051",
+      "category": "hiragana",
+      "guide": "cjk"
+    },
+    {
+      "char": "こ",
+      "codepoint": "U+3053",
+      "category": "hiragana",
+      "guide": "cjk"
+    },
+    {
+      "char": "さ",
+      "codepoint": "U+3055",
+      "category": "hiragana",
+      "guide": "cjk"
+    },
+    {
+      "char": "し",
+      "codepoint": "U+3057",
+      "category": "hiragana",
+      "guide": "cjk"
+    },
+    {
+      "char": "す",
+      "codepoint": "U+3059",
+      "category": "hiragana",
+      "guide": "cjk"
+    },
+    {
+      "char": "せ",
+      "codepoint": "U+305B",
+      "category": "hiragana",
+      "guide": "cjk"
+    },
+    {
+      "char": "そ",
+      "codepoint": "U+305D",
+      "category": "hiragana",
+      "guide": "cjk"
+    },
+    {
+      "char": "た",
+      "codepoint": "U+305F",
+      "category": "hiragana",
+      "guide": "cjk"
+    },
+    {
+      "char": "ち",
+      "codepoint": "U+3061",
+      "category": "hiragana",
+      "guide": "cjk"
+    },
+    {
+      "char": "つ",
+      "codepoint": "U+3064",
+      "category": "hiragana",
+      "guide": "cjk"
+    },
+    {
+      "char": "て",
+      "codepoint": "U+3066",
+      "category": "hiragana",
+      "guide": "cjk"
+    },
+    {
+      "char": "と",
+      "codepoint": "U+3068",
+      "category": "hiragana",
+      "guide": "cjk"
+    },
+    {
+      "char": "な",
+      "codepoint": "U+306A",
+      "category": "hiragana",
+      "guide": "cjk"
+    },
+    {
+      "char": "に",
+      "codepoint": "U+306B",
+      "category": "hiragana",
+      "guide": "cjk"
+    },
+    {
+      "char": "ぬ",
+      "codepoint": "U+306C",
+      "category": "hiragana",
+      "guide": "cjk"
+    },
+    {
+      "char": "ね",
+      "codepoint": "U+306D",
+      "category": "hiragana",
+      "guide": "cjk"
+    },
+    {
+      "char": "の",
+      "codepoint": "U+306E",
+      "category": "hiragana",
+      "guide": "cjk"
+    },
+    {
+      "char": "は",
+      "codepoint": "U+306F",
+      "category": "hiragana",
+      "guide": "cjk"
+    },
+    {
+      "char": "ひ",
+      "codepoint": "U+3072",
+      "category": "hiragana",
+      "guide": "cjk"
+    },
+    {
+      "char": "ふ",
+      "codepoint": "U+3075",
+      "category": "hiragana",
+      "guide": "cjk"
+    },
+    {
+      "char": "へ",
+      "codepoint": "U+3078",
+      "category": "hiragana",
+      "guide": "cjk"
+    },
+    {
+      "char": "ほ",
+      "codepoint": "U+307B",
+      "category": "hiragana",
+      "guide": "cjk"
+    },
+    {
+      "char": "ま",
+      "codepoint": "U+307E",
+      "category": "hiragana",
+      "guide": "cjk"
+    },
+    {
+      "char": "み",
+      "codepoint": "U+307F",
+      "category": "hiragana",
+      "guide": "cjk"
+    },
+    {
+      "char": "む",
+      "codepoint": "U+3080",
+      "category": "hiragana",
+      "guide": "cjk"
+    },
+    {
+      "char": "め",
+      "codepoint": "U+3081",
+      "category": "hiragana",
+      "guide": "cjk"
+    },
+    {
+      "char": "も",
+      "codepoint": "U+3082",
+      "category": "hiragana",
+      "guide": "cjk"
+    },
+    {
+      "char": "や",
+      "codepoint": "U+3084",
+      "category": "hiragana",
+      "guide": "cjk"
+    },
+    {
+      "char": "ゆ",
+      "codepoint": "U+3086",
+      "category": "hiragana",
+      "guide": "cjk"
+    },
+    {
+      "char": "よ",
+      "codepoint": "U+3088",
+      "category": "hiragana",
+      "guide": "cjk"
+    },
+    {
+      "char": "ら",
+      "codepoint": "U+3089",
+      "category": "hiragana",
+      "guide": "cjk"
+    },
+    {
+      "char": "り",
+      "codepoint": "U+308A",
+      "category": "hiragana",
+      "guide": "cjk"
+    },
+    {
+      "char": "る",
+      "codepoint": "U+308B",
+      "category": "hiragana",
+      "guide": "cjk"
+    },
+    {
+      "char": "れ",
+      "codepoint": "U+308C",
+      "category": "hiragana",
+      "guide": "cjk"
+    },
+    {
+      "char": "ろ",
+      "codepoint": "U+308D",
+      "category": "hiragana",
+      "guide": "cjk"
+    },
+    {
+      "char": "わ",
+      "codepoint": "U+308F",
+      "category": "hiragana",
+      "guide": "cjk"
+    },
+    {
+      "char": "を",
+      "codepoint": "U+3092",
+      "category": "hiragana",
+      "guide": "cjk"
+    },
+    {
+      "char": "ん",
+      "codepoint": "U+3093",
+      "category": "hiragana",
+      "guide": "cjk"
+    },
+    {
+      "char": "が",
+      "codepoint": "U+304C",
+      "category": "hiragana",
+      "guide": "cjk"
+    },
+    {
+      "char": "ぎ",
+      "codepoint": "U+304E",
+      "category": "hiragana",
+      "guide": "cjk"
+    },
+    {
+      "char": "ぐ",
+      "codepoint": "U+3050",
+      "category": "hiragana",
+      "guide": "cjk"
+    },
+    {
+      "char": "げ",
+      "codepoint": "U+3052",
+      "category": "hiragana",
+      "guide": "cjk"
+    },
+    {
+      "char": "ご",
+      "codepoint": "U+3054",
+      "category": "hiragana",
+      "guide": "cjk"
+    },
+    {
+      "char": "ざ",
+      "codepoint": "U+3056",
+      "category": "hiragana",
+      "guide": "cjk"
+    },
+    {
+      "char": "じ",
+      "codepoint": "U+3058",
+      "category": "hiragana",
+      "guide": "cjk"
+    },
+    {
+      "char": "ず",
+      "codepoint": "U+305A",
+      "category": "hiragana",
+      "guide": "cjk"
+    },
+    {
+      "char": "ぜ",
+      "codepoint": "U+305C",
+      "category": "hiragana",
+      "guide": "cjk"
+    },
+    {
+      "char": "ぞ",
+      "codepoint": "U+305E",
+      "category": "hiragana",
+      "guide": "cjk"
+    },
+    {
+      "char": "だ",
+      "codepoint": "U+3060",
+      "category": "hiragana",
+      "guide": "cjk"
+    },
+    {
+      "char": "ぢ",
+      "codepoint": "U+3062",
+      "category": "hiragana",
+      "guide": "cjk"
+    },
+    {
+      "char": "づ",
+      "codepoint": "U+3065",
+      "category": "hiragana",
+      "guide": "cjk"
+    },
+    {
+      "char": "で",
+      "codepoint": "U+3067",
+      "category": "hiragana",
+      "guide": "cjk"
+    },
+    {
+      "char": "ど",
+      "codepoint": "U+3069",
+      "category": "hiragana",
+      "guide": "cjk"
+    },
+    {
+      "char": "ば",
+      "codepoint": "U+3070",
+      "category": "hiragana",
+      "guide": "cjk"
+    },
+    {
+      "char": "び",
+      "codepoint": "U+3073",
+      "category": "hiragana",
+      "guide": "cjk"
+    },
+    {
+      "char": "ぶ",
+      "codepoint": "U+3076",
+      "category": "hiragana",
+      "guide": "cjk"
+    },
+    {
+      "char": "べ",
+      "codepoint": "U+3079",
+      "category": "hiragana",
+      "guide": "cjk"
+    },
+    {
+      "char": "ぼ",
+      "codepoint": "U+307C",
+      "category": "hiragana",
+      "guide": "cjk"
+    },
+    {
+      "char": "ぱ",
+      "codepoint": "U+3071",
+      "category": "hiragana",
+      "guide": "cjk"
+    },
+    {
+      "char": "ぴ",
+      "codepoint": "U+3074",
+      "category": "hiragana",
+      "guide": "cjk"
+    },
+    {
+      "char": "ぷ",
+      "codepoint": "U+3077",
+      "category": "hiragana",
+      "guide": "cjk"
+    },
+    {
+      "char": "ぺ",
+      "codepoint": "U+307A",
+      "category": "hiragana",
+      "guide": "cjk"
+    },
+    {
+      "char": "ぽ",
+      "codepoint": "U+307D",
+      "category": "hiragana",
+      "guide": "cjk"
+    },
+    {
+      "char": "ぁ",
+      "codepoint": "U+3041",
+      "category": "hiragana",
+      "guide": "cjk"
+    },
+    {
+      "char": "ぃ",
+      "codepoint": "U+3043",
+      "category": "hiragana",
+      "guide": "cjk"
+    },
+    {
+      "char": "ぅ",
+      "codepoint": "U+3045",
+      "category": "hiragana",
+      "guide": "cjk"
+    },
+    {
+      "char": "ぇ",
+      "codepoint": "U+3047",
+      "category": "hiragana",
+      "guide": "cjk"
+    },
+    {
+      "char": "ぉ",
+      "codepoint": "U+3049",
+      "category": "hiragana",
+      "guide": "cjk"
+    },
+    {
+      "char": "っ",
+      "codepoint": "U+3063",
+      "category": "hiragana",
+      "guide": "cjk"
+    },
+    {
+      "char": "ゃ",
+      "codepoint": "U+3083",
+      "category": "hiragana",
+      "guide": "cjk"
+    },
+    {
+      "char": "ゅ",
+      "codepoint": "U+3085",
+      "category": "hiragana",
+      "guide": "cjk"
+    },
+    {
+      "char": "ょ",
+      "codepoint": "U+3087",
+      "category": "hiragana",
+      "guide": "cjk"
+    },
+    {
+      "char": "ゎ",
+      "codepoint": "U+308E",
+      "category": "hiragana",
+      "guide": "cjk"
+    },
+    {
+      "char": "ー",
+      "codepoint": "U+30FC",
+      "category": "hiragana",
+      "guide": "cjk"
+    },
+    {
+      "char": "ア",
+      "codepoint": "U+30A2",
+      "category": "katakana",
+      "guide": "cjk"
+    },
+    {
+      "char": "イ",
+      "codepoint": "U+30A4",
+      "category": "katakana",
+      "guide": "cjk"
+    },
+    {
+      "char": "ウ",
+      "codepoint": "U+30A6",
+      "category": "katakana",
+      "guide": "cjk"
+    },
+    {
+      "char": "エ",
+      "codepoint": "U+30A8",
+      "category": "katakana",
+      "guide": "cjk"
+    },
+    {
+      "char": "オ",
+      "codepoint": "U+30AA",
+      "category": "katakana",
+      "guide": "cjk"
+    },
+    {
+      "char": "カ",
+      "codepoint": "U+30AB",
+      "category": "katakana",
+      "guide": "cjk"
+    },
+    {
+      "char": "キ",
+      "codepoint": "U+30AD",
+      "category": "katakana",
+      "guide": "cjk"
+    },
+    {
+      "char": "ク",
+      "codepoint": "U+30AF",
+      "category": "katakana",
+      "guide": "cjk"
+    },
+    {
+      "char": "ケ",
+      "codepoint": "U+30B1",
+      "category": "katakana",
+      "guide": "cjk"
+    },
+    {
+      "char": "コ",
+      "codepoint": "U+30B3",
+      "category": "katakana",
+      "guide": "cjk"
+    },
+    {
+      "char": "サ",
+      "codepoint": "U+30B5",
+      "category": "katakana",
+      "guide": "cjk"
+    },
+    {
+      "char": "シ",
+      "codepoint": "U+30B7",
+      "category": "katakana",
+      "guide": "cjk"
+    },
+    {
+      "char": "ス",
+      "codepoint": "U+30B9",
+      "category": "katakana",
+      "guide": "cjk"
+    },
+    {
+      "char": "セ",
+      "codepoint": "U+30BB",
+      "category": "katakana",
+      "guide": "cjk"
+    },
+    {
+      "char": "ソ",
+      "codepoint": "U+30BD",
+      "category": "katakana",
+      "guide": "cjk"
+    },
+    {
+      "char": "タ",
+      "codepoint": "U+30BF",
+      "category": "katakana",
+      "guide": "cjk"
+    },
+    {
+      "char": "チ",
+      "codepoint": "U+30C1",
+      "category": "katakana",
+      "guide": "cjk"
+    },
+    {
+      "char": "ツ",
+      "codepoint": "U+30C4",
+      "category": "katakana",
+      "guide": "cjk"
+    },
+    {
+      "char": "テ",
+      "codepoint": "U+30C6",
+      "category": "katakana",
+      "guide": "cjk"
+    },
+    {
+      "char": "ト",
+      "codepoint": "U+30C8",
+      "category": "katakana",
+      "guide": "cjk"
+    },
+    {
+      "char": "ナ",
+      "codepoint": "U+30CA",
+      "category": "katakana",
+      "guide": "cjk"
+    },
+    {
+      "char": "ニ",
+      "codepoint": "U+30CB",
+      "category": "katakana",
+      "guide": "cjk"
+    },
+    {
+      "char": "ヌ",
+      "codepoint": "U+30CC",
+      "category": "katakana",
+      "guide": "cjk"
+    },
+    {
+      "char": "ネ",
+      "codepoint": "U+30CD",
+      "category": "katakana",
+      "guide": "cjk"
+    },
+    {
+      "char": "ノ",
+      "codepoint": "U+30CE",
+      "category": "katakana",
+      "guide": "cjk"
+    },
+    {
+      "char": "ハ",
+      "codepoint": "U+30CF",
+      "category": "katakana",
+      "guide": "cjk"
+    },
+    {
+      "char": "ヒ",
+      "codepoint": "U+30D2",
+      "category": "katakana",
+      "guide": "cjk"
+    },
+    {
+      "char": "フ",
+      "codepoint": "U+30D5",
+      "category": "katakana",
+      "guide": "cjk"
+    },
+    {
+      "char": "ヘ",
+      "codepoint": "U+30D8",
+      "category": "katakana",
+      "guide": "cjk"
+    },
+    {
+      "char": "ホ",
+      "codepoint": "U+30DB",
+      "category": "katakana",
+      "guide": "cjk"
+    },
+    {
+      "char": "マ",
+      "codepoint": "U+30DE",
+      "category": "katakana",
+      "guide": "cjk"
+    },
+    {
+      "char": "ミ",
+      "codepoint": "U+30DF",
+      "category": "katakana",
+      "guide": "cjk"
+    },
+    {
+      "char": "ム",
+      "codepoint": "U+30E0",
+      "category": "katakana",
+      "guide": "cjk"
+    },
+    {
+      "char": "メ",
+      "codepoint": "U+30E1",
+      "category": "katakana",
+      "guide": "cjk"
+    },
+    {
+      "char": "モ",
+      "codepoint": "U+30E2",
+      "category": "katakana",
+      "guide": "cjk"
+    },
+    {
+      "char": "ヤ",
+      "codepoint": "U+30E4",
+      "category": "katakana",
+      "guide": "cjk"
+    },
+    {
+      "char": "ユ",
+      "codepoint": "U+30E6",
+      "category": "katakana",
+      "guide": "cjk"
+    },
+    {
+      "char": "ヨ",
+      "codepoint": "U+30E8",
+      "category": "katakana",
+      "guide": "cjk"
+    },
+    {
+      "char": "ラ",
+      "codepoint": "U+30E9",
+      "category": "katakana",
+      "guide": "cjk"
+    },
+    {
+      "char": "リ",
+      "codepoint": "U+30EA",
+      "category": "katakana",
+      "guide": "cjk"
+    },
+    {
+      "char": "ル",
+      "codepoint": "U+30EB",
+      "category": "katakana",
+      "guide": "cjk"
+    },
+    {
+      "char": "レ",
+      "codepoint": "U+30EC",
+      "category": "katakana",
+      "guide": "cjk"
+    },
+    {
+      "char": "ロ",
+      "codepoint": "U+30ED",
+      "category": "katakana",
+      "guide": "cjk"
+    },
+    {
+      "char": "ワ",
+      "codepoint": "U+30EF",
+      "category": "katakana",
+      "guide": "cjk"
+    },
+    {
+      "char": "ヲ",
+      "codepoint": "U+30F2",
+      "category": "katakana",
+      "guide": "cjk"
+    },
+    {
+      "char": "ン",
+      "codepoint": "U+30F3",
+      "category": "katakana",
+      "guide": "cjk"
+    },
+    {
+      "char": "ガ",
+      "codepoint": "U+30AC",
+      "category": "katakana",
+      "guide": "cjk"
+    },
+    {
+      "char": "ギ",
+      "codepoint": "U+30AE",
+      "category": "katakana",
+      "guide": "cjk"
+    },
+    {
+      "char": "グ",
+      "codepoint": "U+30B0",
+      "category": "katakana",
+      "guide": "cjk"
+    },
+    {
+      "char": "ゲ",
+      "codepoint": "U+30B2",
+      "category": "katakana",
+      "guide": "cjk"
+    },
+    {
+      "char": "ゴ",
+      "codepoint": "U+30B4",
+      "category": "katakana",
+      "guide": "cjk"
+    },
+    {
+      "char": "ザ",
+      "codepoint": "U+30B6",
+      "category": "katakana",
+      "guide": "cjk"
+    },
+    {
+      "char": "ジ",
+      "codepoint": "U+30B8",
+      "category": "katakana",
+      "guide": "cjk"
+    },
+    {
+      "char": "ズ",
+      "codepoint": "U+30BA",
+      "category": "katakana",
+      "guide": "cjk"
+    },
+    {
+      "char": "ゼ",
+      "codepoint": "U+30BC",
+      "category": "katakana",
+      "guide": "cjk"
+    },
+    {
+      "char": "ゾ",
+      "codepoint": "U+30BE",
+      "category": "katakana",
+      "guide": "cjk"
+    },
+    {
+      "char": "ダ",
+      "codepoint": "U+30C0",
+      "category": "katakana",
+      "guide": "cjk"
+    },
+    {
+      "char": "ヂ",
+      "codepoint": "U+30C2",
+      "category": "katakana",
+      "guide": "cjk"
+    },
+    {
+      "char": "ヅ",
+      "codepoint": "U+30C5",
+      "category": "katakana",
+      "guide": "cjk"
+    },
+    {
+      "char": "デ",
+      "codepoint": "U+30C7",
+      "category": "katakana",
+      "guide": "cjk"
+    },
+    {
+      "char": "ド",
+      "codepoint": "U+30C9",
+      "category": "katakana",
+      "guide": "cjk"
+    },
+    {
+      "char": "バ",
+      "codepoint": "U+30D0",
+      "category": "katakana",
+      "guide": "cjk"
+    },
+    {
+      "char": "ビ",
+      "codepoint": "U+30D3",
+      "category": "katakana",
+      "guide": "cjk"
+    },
+    {
+      "char": "ブ",
+      "codepoint": "U+30D6",
+      "category": "katakana",
+      "guide": "cjk"
+    },
+    {
+      "char": "ベ",
+      "codepoint": "U+30D9",
+      "category": "katakana",
+      "guide": "cjk"
+    },
+    {
+      "char": "ボ",
+      "codepoint": "U+30DC",
+      "category": "katakana",
+      "guide": "cjk"
+    },
+    {
+      "char": "パ",
+      "codepoint": "U+30D1",
+      "category": "katakana",
+      "guide": "cjk"
+    },
+    {
+      "char": "ピ",
+      "codepoint": "U+30D4",
+      "category": "katakana",
+      "guide": "cjk"
+    },
+    {
+      "char": "プ",
+      "codepoint": "U+30D7",
+      "category": "katakana",
+      "guide": "cjk"
+    },
+    {
+      "char": "ペ",
+      "codepoint": "U+30DA",
+      "category": "katakana",
+      "guide": "cjk"
+    },
+    {
+      "char": "ポ",
+      "codepoint": "U+30DD",
+      "category": "katakana",
+      "guide": "cjk"
+    },
+    {
+      "char": "ァ",
+      "codepoint": "U+30A1",
+      "category": "katakana",
+      "guide": "cjk"
+    },
+    {
+      "char": "ィ",
+      "codepoint": "U+30A3",
+      "category": "katakana",
+      "guide": "cjk"
+    },
+    {
+      "char": "ゥ",
+      "codepoint": "U+30A5",
+      "category": "katakana",
+      "guide": "cjk"
+    },
+    {
+      "char": "ェ",
+      "codepoint": "U+30A7",
+      "category": "katakana",
+      "guide": "cjk"
+    },
+    {
+      "char": "ォ",
+      "codepoint": "U+30A9",
+      "category": "katakana",
+      "guide": "cjk"
+    },
+    {
+      "char": "ッ",
+      "codepoint": "U+30C3",
+      "category": "katakana",
+      "guide": "cjk"
+    },
+    {
+      "char": "ャ",
+      "codepoint": "U+30E3",
+      "category": "katakana",
+      "guide": "cjk"
+    },
+    {
+      "char": "ュ",
+      "codepoint": "U+30E5",
+      "category": "katakana",
+      "guide": "cjk"
+    },
+    {
+      "char": "ョ",
+      "codepoint": "U+30E7",
+      "category": "katakana",
+      "guide": "cjk"
+    },
+    {
+      "char": "ヮ",
+      "codepoint": "U+30EE",
+      "category": "katakana",
+      "guide": "cjk"
+    },
+    {
+      "char": "ヴ",
+      "codepoint": "U+30F4",
+      "category": "katakana",
+      "guide": "cjk"
+    },
+    {
+      "char": "A",
+      "codepoint": "U+0041",
+      "category": "latin_upper",
+      "guide": "latin"
+    },
+    {
+      "char": "B",
+      "codepoint": "U+0042",
+      "category": "latin_upper",
+      "guide": "latin"
+    },
+    {
+      "char": "C",
+      "codepoint": "U+0043",
+      "category": "latin_upper",
+      "guide": "latin"
+    },
+    {
+      "char": "D",
+      "codepoint": "U+0044",
+      "category": "latin_upper",
+      "guide": "latin"
+    },
+    {
+      "char": "E",
+      "codepoint": "U+0045",
+      "category": "latin_upper",
+      "guide": "latin"
+    },
+    {
+      "char": "F",
+      "codepoint": "U+0046",
+      "category": "latin_upper",
+      "guide": "latin"
+    },
+    {
+      "char": "G",
+      "codepoint": "U+0047",
+      "category": "latin_upper",
+      "guide": "latin"
+    },
+    {
+      "char": "H",
+      "codepoint": "U+0048",
+      "category": "latin_upper",
+      "guide": "latin"
+    },
+    {
+      "char": "I",
+      "codepoint": "U+0049",
+      "category": "latin_upper",
+      "guide": "latin"
+    },
+    {
+      "char": "J",
+      "codepoint": "U+004A",
+      "category": "latin_upper",
+      "guide": "latin"
+    },
+    {
+      "char": "K",
+      "codepoint": "U+004B",
+      "category": "latin_upper",
+      "guide": "latin"
+    },
+    {
+      "char": "L",
+      "codepoint": "U+004C",
+      "category": "latin_upper",
+      "guide": "latin"
+    },
+    {
+      "char": "M",
+      "codepoint": "U+004D",
+      "category": "latin_upper",
+      "guide": "latin"
+    },
+    {
+      "char": "N",
+      "codepoint": "U+004E",
+      "category": "latin_upper",
+      "guide": "latin"
+    },
+    {
+      "char": "O",
+      "codepoint": "U+004F",
+      "category": "latin_upper",
+      "guide": "latin"
+    },
+    {
+      "char": "P",
+      "codepoint": "U+0050",
+      "category": "latin_upper",
+      "guide": "latin"
+    },
+    {
+      "char": "Q",
+      "codepoint": "U+0051",
+      "category": "latin_upper",
+      "guide": "latin"
+    },
+    {
+      "char": "R",
+      "codepoint": "U+0052",
+      "category": "latin_upper",
+      "guide": "latin"
+    },
+    {
+      "char": "S",
+      "codepoint": "U+0053",
+      "category": "latin_upper",
+      "guide": "latin"
+    },
+    {
+      "char": "T",
+      "codepoint": "U+0054",
+      "category": "latin_upper",
+      "guide": "latin"
+    },
+    {
+      "char": "U",
+      "codepoint": "U+0055",
+      "category": "latin_upper",
+      "guide": "latin"
+    },
+    {
+      "char": "V",
+      "codepoint": "U+0056",
+      "category": "latin_upper",
+      "guide": "latin"
+    },
+    {
+      "char": "W",
+      "codepoint": "U+0057",
+      "category": "latin_upper",
+      "guide": "latin"
+    },
+    {
+      "char": "X",
+      "codepoint": "U+0058",
+      "category": "latin_upper",
+      "guide": "latin"
+    },
+    {
+      "char": "Y",
+      "codepoint": "U+0059",
+      "category": "latin_upper",
+      "guide": "latin"
+    },
+    {
+      "char": "Z",
+      "codepoint": "U+005A",
+      "category": "latin_upper",
+      "guide": "latin"
+    },
+    {
+      "char": "a",
+      "codepoint": "U+0061",
+      "category": "latin_lower",
+      "guide": "latin"
+    },
+    {
+      "char": "b",
+      "codepoint": "U+0062",
+      "category": "latin_lower",
+      "guide": "latin"
+    },
+    {
+      "char": "c",
+      "codepoint": "U+0063",
+      "category": "latin_lower",
+      "guide": "latin"
+    },
+    {
+      "char": "d",
+      "codepoint": "U+0064",
+      "category": "latin_lower",
+      "guide": "latin"
+    },
+    {
+      "char": "e",
+      "codepoint": "U+0065",
+      "category": "latin_lower",
+      "guide": "latin"
+    },
+    {
+      "char": "f",
+      "codepoint": "U+0066",
+      "category": "latin_lower",
+      "guide": "latin"
+    },
+    {
+      "char": "g",
+      "codepoint": "U+0067",
+      "category": "latin_lower",
+      "guide": "latin"
+    },
+    {
+      "char": "h",
+      "codepoint": "U+0068",
+      "category": "latin_lower",
+      "guide": "latin"
+    },
+    {
+      "char": "i",
+      "codepoint": "U+0069",
+      "category": "latin_lower",
+      "guide": "latin"
+    },
+    {
+      "char": "j",
+      "codepoint": "U+006A",
+      "category": "latin_lower",
+      "guide": "latin"
+    },
+    {
+      "char": "k",
+      "codepoint": "U+006B",
+      "category": "latin_lower",
+      "guide": "latin"
+    },
+    {
+      "char": "l",
+      "codepoint": "U+006C",
+      "category": "latin_lower",
+      "guide": "latin"
+    },
+    {
+      "char": "m",
+      "codepoint": "U+006D",
+      "category": "latin_lower",
+      "guide": "latin"
+    },
+    {
+      "char": "n",
+      "codepoint": "U+006E",
+      "category": "latin_lower",
+      "guide": "latin"
+    },
+    {
+      "char": "o",
+      "codepoint": "U+006F",
+      "category": "latin_lower",
+      "guide": "latin"
+    },
+    {
+      "char": "p",
+      "codepoint": "U+0070",
+      "category": "latin_lower",
+      "guide": "latin"
+    },
+    {
+      "char": "q",
+      "codepoint": "U+0071",
+      "category": "latin_lower",
+      "guide": "latin"
+    },
+    {
+      "char": "r",
+      "codepoint": "U+0072",
+      "category": "latin_lower",
+      "guide": "latin"
+    },
+    {
+      "char": "s",
+      "codepoint": "U+0073",
+      "category": "latin_lower",
+      "guide": "latin"
+    },
+    {
+      "char": "t",
+      "codepoint": "U+0074",
+      "category": "latin_lower",
+      "guide": "latin"
+    },
+    {
+      "char": "u",
+      "codepoint": "U+0075",
+      "category": "latin_lower",
+      "guide": "latin"
+    },
+    {
+      "char": "v",
+      "codepoint": "U+0076",
+      "category": "latin_lower",
+      "guide": "latin"
+    },
+    {
+      "char": "w",
+      "codepoint": "U+0077",
+      "category": "latin_lower",
+      "guide": "latin"
+    },
+    {
+      "char": "x",
+      "codepoint": "U+0078",
+      "category": "latin_lower",
+      "guide": "latin"
+    },
+    {
+      "char": "y",
+      "codepoint": "U+0079",
+      "category": "latin_lower",
+      "guide": "latin"
+    },
+    {
+      "char": "z",
+      "codepoint": "U+007A",
+      "category": "latin_lower",
+      "guide": "latin"
+    },
+    {
+      "char": "0",
+      "codepoint": "U+0030",
+      "category": "digits",
+      "guide": "latin"
+    },
+    {
+      "char": "1",
+      "codepoint": "U+0031",
+      "category": "digits",
+      "guide": "latin"
+    },
+    {
+      "char": "2",
+      "codepoint": "U+0032",
+      "category": "digits",
+      "guide": "latin"
+    },
+    {
+      "char": "3",
+      "codepoint": "U+0033",
+      "category": "digits",
+      "guide": "latin"
+    },
+    {
+      "char": "4",
+      "codepoint": "U+0034",
+      "category": "digits",
+      "guide": "latin"
+    },
+    {
+      "char": "5",
+      "codepoint": "U+0035",
+      "category": "digits",
+      "guide": "latin"
+    },
+    {
+      "char": "6",
+      "codepoint": "U+0036",
+      "category": "digits",
+      "guide": "latin"
+    },
+    {
+      "char": "7",
+      "codepoint": "U+0037",
+      "category": "digits",
+      "guide": "latin"
+    },
+    {
+      "char": "8",
+      "codepoint": "U+0038",
+      "category": "digits",
+      "guide": "latin"
+    },
+    {
+      "char": "9",
+      "codepoint": "U+0039",
+      "category": "digits",
+      "guide": "latin"
+    },
+    {
+      "char": "、",
+      "codepoint": "U+3001",
+      "category": "punctuation",
+      "guide": "symbol"
+    },
+    {
+      "char": "。",
+      "codepoint": "U+3002",
+      "category": "punctuation",
+      "guide": "symbol"
+    },
+    {
+      "char": "・",
+      "codepoint": "U+30FB",
+      "category": "punctuation",
+      "guide": "symbol"
+    },
+    {
+      "char": "：",
+      "codepoint": "U+FF1A",
+      "category": "punctuation",
+      "guide": "symbol"
+    },
+    {
+      "char": "；",
+      "codepoint": "U+FF1B",
+      "category": "punctuation",
+      "guide": "symbol"
+    },
+    {
+      "char": "？",
+      "codepoint": "U+FF1F",
+      "category": "punctuation",
+      "guide": "symbol"
+    },
+    {
+      "char": "！",
+      "codepoint": "U+FF01",
+      "category": "punctuation",
+      "guide": "symbol"
+    },
+    {
+      "char": "「",
+      "codepoint": "U+300C",
+      "category": "punctuation",
+      "guide": "symbol"
+    },
+    {
+      "char": "」",
+      "codepoint": "U+300D",
+      "category": "punctuation",
+      "guide": "symbol"
+    },
+    {
+      "char": "『",
+      "codepoint": "U+300E",
+      "category": "punctuation",
+      "guide": "symbol"
+    },
+    {
+      "char": "』",
+      "codepoint": "U+300F",
+      "category": "punctuation",
+      "guide": "symbol"
+    },
+    {
+      "char": "（",
+      "codepoint": "U+FF08",
+      "category": "punctuation",
+      "guide": "symbol"
+    },
+    {
+      "char": "）",
+      "codepoint": "U+FF09",
+      "category": "punctuation",
+      "guide": "symbol"
+    },
+    {
+      "char": "［",
+      "codepoint": "U+FF3B",
+      "category": "punctuation",
+      "guide": "symbol"
+    },
+    {
+      "char": "］",
+      "codepoint": "U+FF3D",
+      "category": "punctuation",
+      "guide": "symbol"
+    },
+    {
+      "char": "【",
+      "codepoint": "U+3010",
+      "category": "punctuation",
+      "guide": "symbol"
+    },
+    {
+      "char": "】",
+      "codepoint": "U+3011",
+      "category": "punctuation",
+      "guide": "symbol"
+    },
+    {
+      "char": "〜",
+      "codepoint": "U+301C",
+      "category": "punctuation",
+      "guide": "symbol"
+    },
+    {
+      "char": "…",
+      "codepoint": "U+2026",
+      "category": "punctuation",
+      "guide": "symbol"
+    },
+    {
+      "char": "―",
+      "codepoint": "U+2015",
+      "category": "punctuation",
+      "guide": "symbol"
+    },
+    {
+      "char": "々",
+      "codepoint": "U+3005",
+      "category": "punctuation",
+      "guide": "symbol"
+    },
+    {
+      "char": "〆",
+      "codepoint": "U+3006",
+      "category": "punctuation",
+      "guide": "symbol"
+    },
+    {
+      "char": ".",
+      "codepoint": "U+002E",
+      "category": "punctuation",
+      "guide": "symbol"
+    },
+    {
+      "char": ",",
+      "codepoint": "U+002C",
+      "category": "punctuation",
+      "guide": "symbol"
+    },
+    {
+      "char": ":",
+      "codepoint": "U+003A",
+      "category": "punctuation",
+      "guide": "symbol"
+    },
+    {
+      "char": ";",
+      "codepoint": "U+003B",
+      "category": "punctuation",
+      "guide": "symbol"
+    },
+    {
+      "char": "?",
+      "codepoint": "U+003F",
+      "category": "punctuation",
+      "guide": "symbol"
+    },
+    {
+      "char": "!",
+      "codepoint": "U+0021",
+      "category": "punctuation",
+      "guide": "symbol"
+    },
+    {
+      "char": "(",
+      "codepoint": "U+0028",
+      "category": "punctuation",
+      "guide": "symbol"
+    },
+    {
+      "char": ")",
+      "codepoint": "U+0029",
+      "category": "punctuation",
+      "guide": "symbol"
+    },
+    {
+      "char": "[",
+      "codepoint": "U+005B",
+      "category": "punctuation",
+      "guide": "symbol"
+    },
+    {
+      "char": "]",
+      "codepoint": "U+005D",
+      "category": "punctuation",
+      "guide": "symbol"
+    },
+    {
+      "char": "/",
+      "codepoint": "U+002F",
+      "category": "punctuation",
+      "guide": "symbol"
+    },
+    {
+      "char": "+",
+      "codepoint": "U+002B",
+      "category": "punctuation",
+      "guide": "symbol"
+    },
+    {
+      "char": "-",
+      "codepoint": "U+002D",
+      "category": "punctuation",
+      "guide": "symbol"
+    },
+    {
+      "char": "=",
+      "codepoint": "U+003D",
+      "category": "punctuation",
+      "guide": "symbol"
+    },
+    {
+      "char": "*",
+      "codepoint": "U+002A",
+      "category": "punctuation",
+      "guide": "symbol"
+    },
+    {
+      "char": "%",
+      "codepoint": "U+0025",
+      "category": "punctuation",
+      "guide": "symbol"
+    },
+    {
+      "char": "&",
+      "codepoint": "U+0026",
+      "category": "punctuation",
+      "guide": "symbol"
+    },
+    {
+      "char": "#",
+      "codepoint": "U+0023",
+      "category": "punctuation",
+      "guide": "symbol"
+    },
+    {
+      "char": "@",
+      "codepoint": "U+0040",
+      "category": "punctuation",
+      "guide": "symbol"
+    },
+    {
+      "char": "~",
+      "codepoint": "U+007E",
+      "category": "punctuation",
+      "guide": "symbol"
+    },
+    {
+      "char": "'",
+      "codepoint": "U+0027",
+      "category": "punctuation",
+      "guide": "symbol"
+    },
+    {
+      "char": "\"",
+      "codepoint": "U+0022",
+      "category": "punctuation",
+      "guide": "symbol"
+    },
+    {
+      "char": "￥",
+      "codepoint": "U+FFE5",
+      "category": "punctuation",
+      "guide": "symbol"
+    },
+    {
+      "char": "¥",
+      "codepoint": "U+00A5",
+      "category": "punctuation",
+      "guide": "symbol"
+    },
+    {
+      "char": "→",
+      "codepoint": "U+2192",
+      "category": "punctuation",
+      "guide": "symbol"
+    },
+    {
+      "char": "←",
+      "codepoint": "U+2190",
+      "category": "punctuation",
+      "guide": "symbol"
+    },
+    {
+      "char": "↑",
+      "codepoint": "U+2191",
+      "category": "punctuation",
+      "guide": "symbol"
+    },
+    {
+      "char": "↓",
+      "codepoint": "U+2193",
+      "category": "punctuation",
+      "guide": "symbol"
+    },
+    {
+      "char": "★",
+      "codepoint": "U+2605",
+      "category": "punctuation",
+      "guide": "symbol"
+    },
+    {
+      "char": "☆",
+      "codepoint": "U+2606",
+      "category": "punctuation",
+      "guide": "symbol"
+    },
+    {
+      "char": "○",
+      "codepoint": "U+25CB",
+      "category": "punctuation",
+      "guide": "symbol"
+    },
+    {
+      "char": "●",
+      "codepoint": "U+25CF",
+      "category": "punctuation",
+      "guide": "symbol"
+    },
+    {
+      "char": "♪",
+      "codepoint": "U+266A",
+      "category": "punctuation",
+      "guide": "symbol"
+    }
+  ]
+}

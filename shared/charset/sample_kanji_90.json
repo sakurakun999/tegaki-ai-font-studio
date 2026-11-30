@@ -1,0 +1,1092 @@
+{
+  "version": "1.0",
+  "count": 90,
+  "chars": [
+    {
+      "char": "永",
+      "codepoint": "U+6C38",
+      "strokes": 5,
+      "radicals": [
+        "Eternity"
+      ],
+      "tag": "基本・永字八法",
+      "category": "sample_kanji",
+      "guide": "cjk"
+    },
+    {
+      "char": "一",
+      "codepoint": "U+4E00",
+      "strokes": 1,
+      "radicals": [
+        "Ground"
+      ],
+      "tag": "基本画",
+      "category": "sample_kanji",
+      "guide": "cjk"
+    },
+    {
+      "char": "二",
+      "codepoint": "U+4E8C",
+      "strokes": 2,
+      "radicals": [
+        "Two"
+      ],
+      "tag": "基本画",
+      "category": "sample_kanji",
+      "guide": "cjk"
+    },
+    {
+      "char": "三",
+      "codepoint": "U+4E09",
+      "strokes": 3,
+      "radicals": [
+        "Ground",
+        "Two"
+      ],
+      "tag": "基本画",
+      "category": "sample_kanji",
+      "guide": "cjk"
+    },
+    {
+      "char": "十",
+      "codepoint": "U+5341",
+      "strokes": 2,
+      "radicals": [
+        "Cross"
+      ],
+      "tag": "基本画",
+      "category": "sample_kanji",
+      "guide": "cjk"
+    },
+    {
+      "char": "大",
+      "codepoint": "U+5927",
+      "strokes": 3,
+      "radicals": [
+        "Big"
+      ],
+      "tag": "基本画",
+      "category": "sample_kanji",
+      "guide": "cjk"
+    },
+    {
+      "char": "小",
+      "codepoint": "U+5C0F",
+      "strokes": 3,
+      "radicals": [
+        "Small"
+      ],
+      "tag": "基本画",
+      "category": "sample_kanji",
+      "guide": "cjk"
+    },
+    {
+      "char": "人",
+      "codepoint": "U+4EBA",
+      "strokes": 2,
+      "radicals": [
+        "Person"
+      ],
+      "tag": "基本画",
+      "category": "sample_kanji",
+      "guide": "cjk"
+    },
+    {
+      "char": "口",
+      "codepoint": "U+53E3",
+      "strokes": 3,
+      "radicals": [
+        "Mouth"
+      ],
+      "tag": "基本画",
+      "category": "sample_kanji",
+      "guide": "cjk"
+    },
+    {
+      "char": "日",
+      "codepoint": "U+65E5",
+      "strokes": 4,
+      "radicals": [
+        "Sun"
+      ],
+      "tag": "基本画",
+      "category": "sample_kanji",
+      "guide": "cjk"
+    },
+    {
+      "char": "月",
+      "codepoint": "U+6708",
+      "strokes": 4,
+      "radicals": [
+        "Moon"
+      ],
+      "tag": "基本画",
+      "category": "sample_kanji",
+      "guide": "cjk"
+    },
+    {
+      "char": "木",
+      "codepoint": "U+6728",
+      "strokes": 4,
+      "radicals": [
+        "Tree"
+      ],
+      "tag": "基本画",
+      "category": "sample_kanji",
+      "guide": "cjk"
+    },
+    {
+      "char": "水",
+      "codepoint": "U+6C34",
+      "strokes": 4,
+      "radicals": [
+        "Water"
+      ],
+      "tag": "基本画",
+      "category": "sample_kanji",
+      "guide": "cjk"
+    },
+    {
+      "char": "火",
+      "codepoint": "U+706B",
+      "strokes": 4,
+      "radicals": [
+        "Fire"
+      ],
+      "tag": "基本画",
+      "category": "sample_kanji",
+      "guide": "cjk"
+    },
+    {
+      "char": "土",
+      "codepoint": "U+571F",
+      "strokes": 3,
+      "radicals": [
+        "Dirt"
+      ],
+      "tag": "基本画",
+      "category": "sample_kanji",
+      "guide": "cjk"
+    },
+    {
+      "char": "山",
+      "codepoint": "U+5C71",
+      "strokes": 3,
+      "radicals": [
+        "Mountain"
+      ],
+      "tag": "基本画",
+      "category": "sample_kanji",
+      "guide": "cjk"
+    },
+    {
+      "char": "川",
+      "codepoint": "U+5DDD",
+      "strokes": 3,
+      "radicals": [
+        "River"
+      ],
+      "tag": "基本画",
+      "category": "sample_kanji",
+      "guide": "cjk"
+    },
+    {
+      "char": "田",
+      "codepoint": "U+7530",
+      "strokes": 5,
+      "radicals": [
+        "Rice Paddy"
+      ],
+      "tag": "基本画",
+      "category": "sample_kanji",
+      "guide": "cjk"
+    },
+    {
+      "char": "力",
+      "codepoint": "U+529B",
+      "strokes": 2,
+      "radicals": [
+        "Power"
+      ],
+      "tag": "基本画",
+      "category": "sample_kanji",
+      "guide": "cjk"
+    },
+    {
+      "char": "心",
+      "codepoint": "U+5FC3",
+      "strokes": 4,
+      "radicals": [
+        "Heart"
+      ],
+      "tag": "基本画",
+      "category": "sample_kanji",
+      "guide": "cjk"
+    },
+    {
+      "char": "海",
+      "codepoint": "U+6D77",
+      "strokes": 9,
+      "radicals": [
+        "Tsunami",
+        "Gun",
+        "Window"
+      ],
+      "tag": "さんずい・新字体",
+      "category": "sample_kanji",
+      "guide": "cjk"
+    },
+    {
+      "char": "休",
+      "codepoint": "U+4F11",
+      "strokes": 6,
+      "radicals": [
+        "Leader",
+        "Tree"
+      ],
+      "tag": "にんべん",
+      "category": "sample_kanji",
+      "guide": "cjk"
+    },
+    {
+      "char": "林",
+      "codepoint": "U+6797",
+      "strokes": 8,
+      "radicals": [
+        "Tree"
+      ],
+      "tag": "きへん",
+      "category": "sample_kanji",
+      "guide": "cjk"
+    },
+    {
+      "char": "持",
+      "codepoint": "U+6301",
+      "strokes": 9,
+      "radicals": [
+        "Fingers",
+        "Temple"
+      ],
+      "tag": "てへん",
+      "category": "sample_kanji",
+      "guide": "cjk"
+    },
+    {
+      "char": "語",
+      "codepoint": "U+8A9E",
+      "strokes": 14,
+      "radicals": [
+        "Say",
+        "Five",
+        "Mouth"
+      ],
+      "tag": "ごんべん",
+      "category": "sample_kanji",
+      "guide": "cjk"
+    },
+    {
+      "char": "絵",
+      "codepoint": "U+7D75",
+      "strokes": 12,
+      "radicals": [
+        "Thread",
+        "Meet"
+      ],
+      "tag": "いとへん・新字体",
+      "category": "sample_kanji",
+      "guide": "cjk"
+    },
+    {
+      "char": "鉄",
+      "codepoint": "U+9244",
+      "strokes": 13,
+      "radicals": [
+        "Gold",
+        "Fault"
+      ],
+      "tag": "かねへん・新字体",
+      "category": "sample_kanji",
+      "guide": "cjk"
+    },
+    {
+      "char": "味",
+      "codepoint": "U+5473",
+      "strokes": 8,
+      "radicals": [
+        "Mouth",
+        "Jet"
+      ],
+      "tag": "くちへん",
+      "category": "sample_kanji",
+      "guide": "cjk"
+    },
+    {
+      "char": "好",
+      "codepoint": "U+597D",
+      "strokes": 6,
+      "radicals": [
+        "Woman",
+        "Child"
+      ],
+      "tag": "おんなへん",
+      "category": "sample_kanji",
+      "guide": "cjk"
+    },
+    {
+      "char": "院",
+      "codepoint": "U+9662",
+      "strokes": 10,
+      "radicals": [
+        "Building",
+        "Roof",
+        "Origin"
+      ],
+      "tag": "こざとへん",
+      "category": "sample_kanji",
+      "guide": "cjk"
+    },
+    {
+      "char": "待",
+      "codepoint": "U+5F85",
+      "strokes": 9,
+      "radicals": [
+        "Loiter",
+        "Temple"
+      ],
+      "tag": "ぎょうにんべん",
+      "category": "sample_kanji",
+      "guide": "cjk"
+    },
+    {
+      "char": "独",
+      "codepoint": "U+72EC",
+      "strokes": 9,
+      "radicals": [
+        "Animal",
+        "Insect"
+      ],
+      "tag": "けものへん",
+      "category": "sample_kanji",
+      "guide": "cjk"
+    },
+    {
+      "char": "社",
+      "codepoint": "U+793E",
+      "strokes": 7,
+      "radicals": [
+        "Spirit",
+        "Dirt"
+      ],
+      "tag": "しめすへん",
+      "category": "sample_kanji",
+      "guide": "cjk"
+    },
+    {
+      "char": "秋",
+      "codepoint": "U+79CB",
+      "strokes": 9,
+      "radicals": [
+        "Grain",
+        "Fire"
+      ],
+      "tag": "のぎへん",
+      "category": "sample_kanji",
+      "guide": "cjk"
+    },
+    {
+      "char": "焼",
+      "codepoint": "U+713C",
+      "strokes": 12,
+      "radicals": [
+        "Fire",
+        "Gambler"
+      ],
+      "tag": "ひへん",
+      "category": "sample_kanji",
+      "guide": "cjk"
+    },
+    {
+      "char": "地",
+      "codepoint": "U+5730",
+      "strokes": 6,
+      "radicals": [
+        "Dirt",
+        "Alligator"
+      ],
+      "tag": "つちへん",
+      "category": "sample_kanji",
+      "guide": "cjk"
+    },
+    {
+      "char": "研",
+      "codepoint": "U+7814",
+      "strokes": 9,
+      "radicals": [
+        "Stone",
+        "Lantern"
+      ],
+      "tag": "いしへん",
+      "category": "sample_kanji",
+      "guide": "cjk"
+    },
+    {
+      "char": "駅",
+      "codepoint": "U+99C5",
+      "strokes": 14,
+      "radicals": [
+        "Horse",
+        "Shrimp"
+      ],
+      "tag": "うまへん・新字体",
+      "category": "sample_kanji",
+      "guide": "cjk"
+    },
+    {
+      "char": "鮮",
+      "codepoint": "U+9BAE",
+      "strokes": 17,
+      "radicals": [
+        "Sheep",
+        "Fish"
+      ],
+      "tag": "うおへん",
+      "category": "sample_kanji",
+      "guide": "cjk"
+    },
+    {
+      "char": "鳴",
+      "codepoint": "U+9CF4",
+      "strokes": 14,
+      "radicals": [
+        "Mouth",
+        "Bird"
+      ],
+      "tag": "とりへん",
+      "category": "sample_kanji",
+      "guide": "cjk"
+    },
+    {
+      "char": "時",
+      "codepoint": "U+6642",
+      "strokes": 10,
+      "radicals": [
+        "Sun",
+        "Temple"
+      ],
+      "tag": "ひへん",
+      "category": "sample_kanji",
+      "guide": "cjk"
+    },
+    {
+      "char": "明",
+      "codepoint": "U+660E",
+      "strokes": 8,
+      "radicals": [
+        "Sun",
+        "Moon"
+      ],
+      "tag": "へんつくり",
+      "category": "sample_kanji",
+      "guide": "cjk"
+    },
+    {
+      "char": "朝",
+      "codepoint": "U+671D",
+      "strokes": 12,
+      "radicals": [
+        "Cross",
+        "Sun",
+        "Moon"
+      ],
+      "tag": "複雑構成",
+      "category": "sample_kanji",
+      "guide": "cjk"
+    },
+    {
+      "char": "親",
+      "codepoint": "U+89AA",
+      "strokes": 16,
+      "radicals": [
+        "Stand",
+        "Tree",
+        "See"
+      ],
+      "tag": "みる",
+      "category": "sample_kanji",
+      "guide": "cjk"
+    },
+    {
+      "char": "新",
+      "codepoint": "U+65B0",
+      "strokes": 13,
+      "radicals": [
+        "Stand",
+        "Tree",
+        "Axe"
+      ],
+      "tag": "おのづくり",
+      "category": "sample_kanji",
+      "guide": "cjk"
+    },
+    {
+      "char": "花",
+      "codepoint": "U+82B1",
+      "strokes": 7,
+      "radicals": [
+        "Flowers",
+        "Leader",
+        "Spoon"
+      ],
+      "tag": "くさかんむり",
+      "category": "sample_kanji",
+      "guide": "cjk"
+    },
+    {
+      "char": "答",
+      "codepoint": "U+7B54",
+      "strokes": 12,
+      "radicals": [
+        "Bamboo",
+        "Suit"
+      ],
+      "tag": "たけかんむり",
+      "category": "sample_kanji",
+      "guide": "cjk"
+    },
+    {
+      "char": "家",
+      "codepoint": "U+5BB6",
+      "strokes": 10,
+      "radicals": [
+        "Roof",
+        "Pig"
+      ],
+      "tag": "うかんむり",
+      "category": "sample_kanji",
+      "guide": "cjk"
+    },
+    {
+      "char": "雪",
+      "codepoint": "U+96EA",
+      "strokes": 11,
+      "radicals": [
+        "Rain",
+        "Wolverine"
+      ],
+      "tag": "あめかんむり",
+      "category": "sample_kanji",
+      "guide": "cjk"
+    },
+    {
+      "char": "道",
+      "codepoint": "U+9053",
+      "strokes": 12,
+      "radicals": [
+        "Scooter",
+        "Neck"
+      ],
+      "tag": "しんにょう",
+      "category": "sample_kanji",
+      "guide": "cjk"
+    },
+    {
+      "char": "国",
+      "codepoint": "U+56FD",
+      "strokes": 8,
+      "radicals": [
+        "Mouth",
+        "King",
+        "Drop"
+      ],
+      "tag": "くにがまえ・新字体",
+      "category": "sample_kanji",
+      "guide": "cjk"
+    },
+    {
+      "char": "間",
+      "codepoint": "U+9593",
+      "strokes": 12,
+      "radicals": [
+        "Gate",
+        "Sun"
+      ],
+      "tag": "もんがまえ",
+      "category": "sample_kanji",
+      "guide": "cjk"
+    },
+    {
+      "char": "広",
+      "codepoint": "U+5E83",
+      "strokes": 5,
+      "radicals": [
+        "Canopy",
+        "Private"
+      ],
+      "tag": "まだれ・新字体",
+      "category": "sample_kanji",
+      "guide": "cjk"
+    },
+    {
+      "char": "病",
+      "codepoint": "U+75C5",
+      "strokes": 10,
+      "radicals": [
+        "Sick",
+        "Dynamite"
+      ],
+      "tag": "やまいだれ",
+      "category": "sample_kanji",
+      "guide": "cjk"
+    },
+    {
+      "char": "原",
+      "codepoint": "U+539F",
+      "strokes": 10,
+      "radicals": [
+        "Original"
+      ],
+      "tag": "がんだれ",
+      "category": "sample_kanji",
+      "guide": "cjk"
+    },
+    {
+      "char": "屋",
+      "codepoint": "U+5C4B",
+      "strokes": 9,
+      "radicals": [
+        "Flag",
+        "Ground",
+        "Private",
+        "Dirt"
+      ],
+      "tag": "しかばね",
+      "category": "sample_kanji",
+      "guide": "cjk"
+    },
+    {
+      "char": "思",
+      "codepoint": "U+601D",
+      "strokes": 9,
+      "radicals": [
+        "Rice Paddy",
+        "Heart"
+      ],
+      "tag": "こころ脚",
+      "category": "sample_kanji",
+      "guide": "cjk"
+    },
+    {
+      "char": "熱",
+      "codepoint": "U+71B1",
+      "strokes": 15,
+      "radicals": [
+        "Womb",
+        "Circle",
+        "Boil"
+      ],
+      "tag": "れっか",
+      "category": "sample_kanji",
+      "guide": "cjk"
+    },
+    {
+      "char": "風",
+      "codepoint": "U+98A8",
+      "strokes": 9,
+      "radicals": [
+        "Table",
+        "Slide",
+        "Insect"
+      ],
+      "tag": "かぜがまえ",
+      "category": "sample_kanji",
+      "guide": "cjk"
+    },
+    {
+      "char": "気",
+      "codepoint": "U+6C17",
+      "strokes": 6,
+      "radicals": [
+        "Energy",
+        "Treasure"
+      ],
+      "tag": "きがまえ・新字体",
+      "category": "sample_kanji",
+      "guide": "cjk"
+    },
+    {
+      "char": "進",
+      "codepoint": "U+9032",
+      "strokes": 11,
+      "radicals": [
+        "Scooter",
+        "Turkey"
+      ],
+      "tag": "しんにょう",
+      "category": "sample_kanji",
+      "guide": "cjk"
+    },
+    {
+      "char": "遠",
+      "codepoint": "U+9060",
+      "strokes": 13,
+      "radicals": [
+        "Scooter",
+        "Zombie"
+      ],
+      "tag": "しんにょう",
+      "category": "sample_kanji",
+      "guide": "cjk"
+    },
+    {
+      "char": "辺",
+      "codepoint": "U+8FBA",
+      "strokes": 5,
+      "radicals": [
+        "Scooter",
+        "Sword"
+      ],
+      "tag": "しんにょう・新字体",
+      "category": "sample_kanji",
+      "guide": "cjk"
+    },
+    {
+      "char": "近",
+      "codepoint": "U+8FD1",
+      "strokes": 7,
+      "radicals": [
+        "Scooter",
+        "Axe"
+      ],
+      "tag": "しんにょう",
+      "category": "sample_kanji",
+      "guide": "cjk"
+    },
+    {
+      "char": "週",
+      "codepoint": "U+9031",
+      "strokes": 11,
+      "radicals": [
+        "Scooter",
+        "Circumference"
+      ],
+      "tag": "しんにょう",
+      "category": "sample_kanji",
+      "guide": "cjk"
+    },
+    {
+      "char": "直",
+      "codepoint": "U+76F4",
+      "strokes": 8,
+      "radicals": [
+        "Lion",
+        "Cross",
+        "Eye"
+      ],
+      "tag": "新字体重要",
+      "category": "sample_kanji",
+      "guide": "cjk"
+    },
+    {
+      "char": "骨",
+      "codepoint": "U+9AA8",
+      "strokes": 10,
+      "radicals": [
+        "Mustache",
+        "Forehead",
+        "Moon"
+      ],
+      "tag": "新字体重要",
+      "category": "sample_kanji",
+      "guide": "cjk"
+    },
+    {
+      "char": "令",
+      "codepoint": "U+4EE4",
+      "strokes": 5,
+      "radicals": [
+        "Orders"
+      ],
+      "tag": "新字体重要",
+      "category": "sample_kanji",
+      "guide": "cjk"
+    },
+    {
+      "char": "転",
+      "codepoint": "U+8EE2",
+      "strokes": 11,
+      "radicals": [
+        "Car",
+        "Cloud"
+      ],
+      "tag": "新字体重要",
+      "category": "sample_kanji",
+      "guide": "cjk"
+    },
+    {
+      "char": "変",
+      "codepoint": "U+5909",
+      "strokes": 9,
+      "radicals": [
+        "Red",
+        "Winter"
+      ],
+      "tag": "新字体重要",
+      "category": "sample_kanji",
+      "guide": "cjk"
+    },
+    {
+      "char": "伝",
+      "codepoint": "U+4F1D",
+      "strokes": 6,
+      "radicals": [
+        "Leader",
+        "Cloud"
+      ],
+      "tag": "新字体重要",
+      "category": "sample_kanji",
+      "guide": "cjk"
+    },
+    {
+      "char": "楽",
+      "codepoint": "U+697D",
+      "strokes": 13,
+      "radicals": [
+        "White",
+        "Ice",
+        "Tree"
+      ],
+      "tag": "新字体重要",
+      "category": "sample_kanji",
+      "guide": "cjk"
+    },
+    {
+      "char": "読",
+      "codepoint": "U+8AAD",
+      "strokes": 14,
+      "radicals": [
+        "Say",
+        "Sell"
+      ],
+      "tag": "新字体重要",
+      "category": "sample_kanji",
+      "guide": "cjk"
+    },
+    {
+      "char": "書",
+      "codepoint": "U+66F8",
+      "strokes": 10,
+      "radicals": [
+        "Brush",
+        "Sun"
+      ],
+      "tag": "高頻度",
+      "category": "sample_kanji",
+      "guide": "cjk"
+    },
+    {
+      "char": "漢",
+      "codepoint": "U+6F22",
+      "strokes": 13,
+      "radicals": [
+        "Tsunami",
+        "Chinese"
+      ],
+      "tag": "高画数",
+      "category": "sample_kanji",
+      "guide": "cjk"
+    },
+    {
+      "char": "字",
+      "codepoint": "U+5B57",
+      "strokes": 6,
+      "radicals": [
+        "Roof",
+        "Child"
+      ],
+      "tag": "高頻度",
+      "category": "sample_kanji",
+      "guide": "cjk"
+    },
+    {
+      "char": "選",
+      "codepoint": "U+9078",
+      "strokes": 15,
+      "radicals": [
+        "Scooter",
+        "Oneself",
+        "Together"
+      ],
+      "tag": "高画数",
+      "category": "sample_kanji",
+      "guide": "cjk"
+    },
+    {
+      "char": "難",
+      "codepoint": "U+96E3",
+      "strokes": 18,
+      "radicals": [
+        "Chinese",
+        "Turkey"
+      ],
+      "tag": "高画数",
+      "category": "sample_kanji",
+      "guide": "cjk"
+    },
+    {
+      "char": "響",
+      "codepoint": "U+97FF",
+      "strokes": 20,
+      "radicals": [
+        "Poop",
+        "Root",
+        "Building",
+        "Sound"
+      ],
+      "tag": "高画数",
+      "category": "sample_kanji",
+      "guide": "cjk"
+    },
+    {
+      "char": "機",
+      "codepoint": "U+6A5F",
+      "strokes": 16,
+      "radicals": [
+        "Tree",
+        "Poop",
+        "Drunkard",
+        "Person"
+      ],
+      "tag": "高画数",
+      "category": "sample_kanji",
+      "guide": "cjk"
+    },
+    {
+      "char": "議",
+      "codepoint": "U+8B70",
+      "strokes": 20,
+      "radicals": [
+        "Say",
+        "Righteousness"
+      ],
+      "tag": "高画数",
+      "category": "sample_kanji",
+      "guide": "cjk"
+    },
+    {
+      "char": "観",
+      "codepoint": "U+89B3",
+      "strokes": 18,
+      "radicals": [
+        "Arrow",
+        "Turkey",
+        "See"
+      ],
+      "tag": "新字体・高画数",
+      "category": "sample_kanji",
+      "guide": "cjk"
+    },
+    {
+      "char": "験",
+      "codepoint": "U+9A13",
+      "strokes": 18,
+      "radicals": [
+        "Horse",
+        "Squid"
+      ],
+      "tag": "新字体・高画数",
+      "category": "sample_kanji",
+      "guide": "cjk"
+    },
+    {
+      "char": "際",
+      "codepoint": "U+969B",
+      "strokes": 14,
+      "radicals": [
+        "Building",
+        "Festival"
+      ],
+      "tag": "高画数",
+      "category": "sample_kanji",
+      "guide": "cjk"
+    },
+    {
+      "char": "雑",
+      "codepoint": "U+96D1",
+      "strokes": 14,
+      "radicals": [
+        "Nine",
+        "Tree",
+        "Turkey"
+      ],
+      "tag": "高画数",
+      "category": "sample_kanji",
+      "guide": "cjk"
+    },
+    {
+      "char": "曜",
+      "codepoint": "U+66DC",
+      "strokes": 18,
+      "radicals": [
+        "Sun",
+        "Wolverine",
+        "Turkey"
+      ],
+      "tag": "高画数",
+      "category": "sample_kanji",
+      "guide": "cjk"
+    },
+    {
+      "char": "類",
+      "codepoint": "U+985E",
+      "strokes": 18,
+      "radicals": [
+        "Rice",
+        "Big",
+        "Geoduck"
+      ],
+      "tag": "おおがい",
+      "category": "sample_kanji",
+      "guide": "cjk"
+    },
+    {
+      "char": "顔",
+      "codepoint": "U+9854",
+      "strokes": 18,
+      "radicals": [
+        "Stand",
+        "Cliff",
+        "Hair",
+        "Geoduck"
+      ],
+      "tag": "おおがい・高画数",
+      "category": "sample_kanji",
+      "guide": "cjk"
+    },
+    {
+      "char": "題",
+      "codepoint": "U+984C",
+      "strokes": 18,
+      "radicals": [
+        "Sun",
+        "Correct",
+        "Geoduck"
+      ],
+      "tag": "おおがい・高画数",
+      "category": "sample_kanji",
+      "guide": "cjk"
+    },
+    {
+      "char": "鏡",
+      "codepoint": "U+93E1",
+      "strokes": 19,
+      "radicals": [
+        "Gold",
+        "Stand",
+        "See"
+      ],
+      "tag": "高画数",
+      "category": "sample_kanji",
+      "guide": "cjk"
+    }
+  ]
+}

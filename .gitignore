@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+web/node_modules/
+web/dist/
+work/
+output/
+*.ttf
+*.woff2
+*.zip

@@ -1,0 +1,1 @@
+{"root":["./src/App.tsx","./src/main.tsx","./src/components/DrawingCanvas.tsx","./src/components/ReviewMode.tsx","./src/components/StudioMode.tsx","./src/data/charsets.ts","./src/lib/datasetZip.ts","./src/lib/storage.ts","./src/lib/strokeEngine.ts","./src/lib/__tests__/core.test.ts","./src/types/glyph.ts"],"version":"5.9.3"}

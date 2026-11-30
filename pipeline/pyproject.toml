@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tegaki-font"
+version = "0.1.0"
+description = "AI-assisted Japanese handwriting font generation & proportional TTF/WOFF2 builder"
+requires-python = ">=3.10"
+dependencies = [
+    "fonttools>=4.51.0",
+    "brotli>=1.1.0",
+    "Pillow>=10.3.0",
+    "numpy>=1.26.0",
+    "scipy>=1.12.0",
+    "vtracer>=0.6.11",
+    "skia-pathops>=0.8.0.post1",
+    "tqdm>=4.66.0",
+]
+
+[project.optional-dependencies]
+ai = [
+    "torch>=2.2.0",
+    "torchvision>=0.17.0",
+    "diffusers>=0.27.0",
+    "accelerate>=0.29.0",
+    "huggingface_hub>=0.23.0",
+    "einops>=0.7.0",
+]
+dev = [
+    "pytest>=8.0.0",
+    "nbformat>=5.10.0",
+]
+
+[project.scripts]
+tegaki-font = "tegaki_font.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["tegaki_font*"]
