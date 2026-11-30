@@ -79,7 +79,7 @@ def ensure_fontdiffuser_repo_and_ckpt(work_dir: Path) -> tuple[Path, Path]:
 
 
 def _load_fontdiffuser_models(repo_dir: Path, ckpt_dir: Path, device: str):
-    """Load FontDiffuser UNet, ContentEncoder, StyleEncoder, and DPM-Solver++ pipeline."""
+    """Load FontDiffuser UNet, ContentEncoder, StyleEncoder, train model, and DPM-Solver++ pipeline."""
     import torch
 
     if str(repo_dir) not in sys.path:
@@ -87,63 +87,26 @@ def _load_fontdiffuser_models(repo_dir: Path, ckpt_dir: Path, device: str):
 
     from configs.fontdiffuser import get_parser
     from src import (
-        ContentEncoder,
         FontDiffuserDPMPipeline,
+        FontDiffuserModel,
         FontDiffuserModelDPM,
-        StyleEncoder,
-        UNet,
+        build_content_encoder,
+        build_ddpm_scheduler,
+        build_style_encoder,
+        build_unet,
     )
-    from src.dpm_solver.pipeline_dpm_solver import FontDiffuserDPMPipeline as _  # noqa: F401
-    from diffusers import DDPMScheduler
 
     parser = get_parser()
     args = parser.parse_args([])
     args.resolution = 96
-    args.content_image_size = 96
-    args.style_image_size = 96
+    args.content_image_size = (96, 96)
+    args.style_image_size = (96, 96)
     args.ckpt_dir = str(ckpt_dir)
     args.device = device
 
-    unet = UNet(
-        sample_size=args.resolution,
-        in_channels=3,
-        out_channels=3,
-        flip_sin_to_cos=True,
-        freq_shift=0,
-        down_block_types=(
-            "DownBlock2D",
-            "MCADownBlock2D",
-            "MCADownBlock2D",
-            "DownBlock2D",
-        ),
-        up_block_types=(
-            "UpBlock2D",
-            "StyleRSIUpBlock2D",
-            "StyleRSIUpBlock2D",
-            "UpBlock2D",
-        ),
-        block_out_channels=(64, 128, 256, 512),
-        layers_per_block=2,
-        downsample_padding=1,
-        mid_block_scale_factor=1,
-        act_fn="silu",
-        norm_num_groups=32,
-        norm_eps=1e-5,
-        cross_attention_dim=(64 * 16, 128 * 8, 256 * 4, 512 * 2),
-        attention_head_dim=1,
-        channel_attn=True,
-        content_encoder_downsample_size=3,
-        content_start_channel=64,
-        reduction=32,
-    )
-    style_encoder = StyleEncoder(
-        G_ch=64,
-        resolution=args.style_image_size,
-    )
-    content_encoder = ContentEncoder(
-        G_ch=64,
-        resolution=args.content_image_size,
-    )
+    unet = build_unet(args)
+    style_encoder = build_style_encoder(args)
+    content_encoder = build_content_encoder(args)
 
     unet.load_state_dict(torch.load(ckpt_dir / "unet.pth", map_location="cpu"))
     style_encoder.load_state_dict(torch.load(ckpt_dir / "style_encoder.pth", map_location="cpu"))
@@ -153,28 +116,25 @@ def _load_fontdiffuser_models(repo_dir: Path, ckpt_dir: Path, device: str):
     style_encoder.to(device)
     content_encoder.to(device)
 
-    noise_scheduler = DDPMScheduler(
-        num_train_timesteps=1000,
-        beta_start=0.0001,
-        beta_end=0.02,
-        beta_schedule="scaled_linear",
-        trained_betas=None,
-        variance_type="fixed_small",
-        clip_sample=True,
+    noise_scheduler = build_ddpm_scheduler(args)
+    train_model = FontDiffuserModel(
+        unet=unet,
+        style_encoder=style_encoder,
+        content_encoder=content_encoder,
     )
-    model = FontDiffuserModelDPM(
+    dpm_model = FontDiffuserModelDPM(
         unet=unet,
         style_encoder=style_encoder,
         content_encoder=content_encoder,
     )
     pipe = FontDiffuserDPMPipeline(
-        model=model,
+        model=dpm_model,
         ddpm_train_scheduler=noise_scheduler,
         model_type="noise",
         guidance_type="classifier-free",
         guidance_scale=7.5,
     )
-    return model, pipe, noise_scheduler
+    return train_model, pipe, noise_scheduler
 
 
 def _pil_to_tensor(img: Image.Image, size: int = 96):
@@ -257,7 +217,7 @@ def finetune_on_user_handwriting(
         ).long()
         noisy = noise_scheduler.add_noise(x0, noise, timesteps)
 
-        pred_noise = model(
+        pred_noise, _offset_out = model(
             x_t=noisy,
             timesteps=timesteps,
             style_images=xs,

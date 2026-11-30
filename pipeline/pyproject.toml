@@ -26,6 +26,8 @@ ai = [
     "accelerate>=0.29.0",
     "huggingface_hub>=0.23.0",
     "einops>=0.7.0",
+    "info-nce-pytorch>=0.1.4",
+    "kornia>=0.7.0",
 ]
 dev = [
     "pytest>=8.0.0",
